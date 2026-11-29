@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T15:46:31.735Z",
+  "updated_at": "2026-11-29T05:45:49.957Z",
   "window": {
     "min_minutes": 15,
     "max_minutes": 90
   },
-  "recorded_races": 99,
+  "recorded_races": 100,
   "paired": [
     {
       "id": "place:9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5:5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450:b0744dd54030a8e6df586e37db20a71c0f820a275652930930f362a4e526fcfd",
@@ -33,10 +33,10 @@
       "kind": "place",
       "model": "5.0-history",
       "bundle_hash": "9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5",
-      "recorded": 99,
+      "recorded": 100,
       "settled": 99,
       "hits": 52,
-      "pending": 0,
+      "pending": 1,
       "void": 0,
       "brier_sum": 25.63541162596357,
       "hit_rate": 0.5252525252525253,
@@ -48,10 +48,10 @@
       "kind": "pair",
       "model": "5.0-history",
       "bundle_hash": "9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5",
-      "recorded": 99,
+      "recorded": 100,
       "settled": 99,
       "hits": 18,
-      "pending": 0,
+      "pending": 1,
       "void": 0,
       "brier_sum": 14.594005243700492,
       "hit_rate": 0.18181818181818182,
@@ -63,10 +63,10 @@
       "kind": "place",
       "model": "7.0-race-pace",
       "bundle_hash": "5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450",
-      "recorded": 96,
+      "recorded": 97,
       "settled": 96,
       "hits": 58,
-      "pending": 0,
+      "pending": 1,
       "void": 0,
       "brier_sum": 22.641938035728618,
       "hit_rate": 0.6041666666666666,
@@ -78,10 +78,10 @@
       "kind": "pair",
       "model": "7.0-race-pace",
       "bundle_hash": "5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450",
-      "recorded": 96,
+      "recorded": 97,
       "settled": 96,
       "hits": 24,
-      "pending": 0,
+      "pending": 1,
       "void": 0,
       "brier_sum": 17.10554463554538,
       "hit_rate": 0.25,
@@ -104,6 +104,49 @@
     }
   ],
   "recent": [
+    {
+      "id": "20261129:seoul:8",
+      "date": "20261129",
+      "venue": "seoul",
+      "race_no": 8,
+      "saved_at": "2026-11-29T05:45:49.957Z",
+      "tracks": {
+        "general": {
+          "place": {
+            "numbers": [
+              11
+            ],
+            "prob": 0.49097659566085494,
+            "status": "pending"
+          },
+          "pair": {
+            "numbers": [
+              4,
+              11
+            ],
+            "prob": 0.14890114636235932,
+            "status": "pending"
+          }
+        },
+        "challenger": {
+          "place": {
+            "numbers": [
+              11
+            ],
+            "prob": 0.5305915932052977,
+            "status": "pending"
+          },
+          "pair": {
+            "numbers": [
+              2,
+              11
+            ],
+            "prob": 0.1270078706652236,
+            "status": "pending"
+          }
+        }
+      }
+    },
     {
       "id": "20261128:jeju:6",
       "date": "20261128",
