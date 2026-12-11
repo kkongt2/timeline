@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:43:41+09:00",
+  "updated_at": "2026-12-11T22:48:02+09:00",
   "races": [
     {
       "venue": "busan",
@@ -35,6 +35,10 @@
             8
           ],
           "horse_id": "0054166",
+          "horse_weight": 477.0,
+          "horse_weight_change": -5.0,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 140,
             "wins": 5,
@@ -53,8 +57,6 @@
             "quinella_rate": 0.1806020066889632,
             "place_rate": 0.28762541806020064
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -182,6 +184,10 @@
             10
           ],
           "horse_id": "0061650",
+          "horse_weight": 473.0,
+          "horse_weight_change": -14.0,
+          "previous_weight": 487.0,
+          "average_weight": 487.0,
           "jockey_stats_1y": {
             "starts": 259,
             "wins": 22,
@@ -200,8 +206,6 @@
             "quinella_rate": 0.1111111111111111,
             "place_rate": 0.2222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -328,6 +332,10 @@
             4
           ],
           "horse_id": "0055705",
+          "horse_weight": 446.0,
+          "horse_weight_change": -6.0,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 418,
             "wins": 49,
@@ -346,8 +354,6 @@
             "quinella_rate": 0.2072072072072072,
             "place_rate": 0.2927927927927928
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -478,6 +484,10 @@
             11
           ],
           "horse_id": "0055600",
+          "horse_weight": 490.0,
+          "horse_weight_change": 6.0,
+          "previous_weight": 484.0,
+          "average_weight": 477.0,
           "jockey_stats_1y": {
             "starts": 419,
             "wins": 28,
@@ -496,8 +506,6 @@
             "quinella_rate": 0.1393188854489164,
             "place_rate": 0.21981424148606812
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.15,
             0.04375,
@@ -628,6 +636,10 @@
             7
           ],
           "horse_id": "0055645",
+          "horse_weight": 408.0,
+          "horse_weight_change": -10.0,
+          "previous_weight": 418.0,
+          "average_weight": 425.0,
           "jockey_stats_1y": {
             "starts": 337,
             "wins": 11,
@@ -646,8 +658,6 @@
             "quinella_rate": 0.15046296296296297,
             "place_rate": 0.2175925925925926
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.15,
             0.04375,
@@ -777,6 +787,10 @@
             9
           ],
           "horse_id": "0055802",
+          "horse_weight": 431.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 432.0,
+          "average_weight": 440.0,
           "jockey_stats_1y": {
             "starts": 451,
             "wins": 24,
@@ -795,8 +809,6 @@
             "quinella_rate": 0.1720183486238532,
             "place_rate": 0.23853211009174313
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -927,6 +939,10 @@
             10
           ],
           "horse_id": "0054089",
+          "horse_weight": 484.0,
+          "horse_weight_change": -5.0,
+          "previous_weight": 489.0,
+          "average_weight": 488.0,
           "jockey_stats_1y": {
             "starts": 394,
             "wins": 45,
@@ -945,8 +961,6 @@
             "quinella_rate": 0.24803149606299213,
             "place_rate": 0.33070866141732286
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.15,
             0.04375,
@@ -1075,6 +1089,10 @@
             7
           ],
           "horse_id": "0056046",
+          "horse_weight": 428.0,
+          "horse_weight_change": -13.0,
+          "previous_weight": 441.0,
+          "average_weight": 445.0,
           "jockey_stats_1y": {
             "starts": 678,
             "wins": 138,
@@ -1093,8 +1111,6 @@
             "quinella_rate": 0.24842767295597484,
             "place_rate": 0.3522012578616352
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0583333333,
@@ -1224,6 +1240,10 @@
             4
           ],
           "horse_id": "0056583",
+          "horse_weight": 441.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 443.0,
+          "average_weight": 443.0,
           "jockey_stats_1y": {
             "starts": 435,
             "wins": 44,
@@ -1242,8 +1262,6 @@
             "quinella_rate": 0.1806020066889632,
             "place_rate": 0.28762541806020064
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -1373,6 +1391,10 @@
             9
           ],
           "horse_id": "0055187",
+          "horse_weight": 459.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 454.0,
+          "average_weight": 442.0,
           "jockey_stats_1y": {
             "starts": 321,
             "wins": 36,
@@ -1391,8 +1413,6 @@
             "quinella_rate": 0.3,
             "place_rate": 0.4222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3666666667,
             0.0583333333,
@@ -1523,6 +1543,10 @@
             5
           ],
           "horse_id": "0052875",
+          "horse_weight": 449.0,
+          "horse_weight_change": 8.0,
+          "previous_weight": 441.0,
+          "average_weight": 455.0,
           "jockey_stats_1y": {
             "starts": 234,
             "wins": 7,
@@ -1541,8 +1565,6 @@
             "quinella_rate": 0.11067193675889328,
             "place_rate": 0.22134387351778656
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -1647,11 +1669,98 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                8
+              ],
+              "odds": 1.6
+            },
+            {
+              "numbers": [
+                3
+              ],
+              "odds": 1.2
+            },
+            {
+              "numbers": [
+                9
+              ],
+              "odds": 1.4
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                3,
+                8
+              ],
+              "odds": 2.7
+            },
+            {
+              "numbers": [
+                8,
+                9
+              ],
+              "odds": 3.7
+            },
+            {
+              "numbers": [
+                3,
+                9
+              ],
+              "odds": 2.0
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                3,
+                8,
+                9
+              ],
+              "odds": 6.9
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=1",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "busan",
@@ -1691,6 +1800,10 @@
             7
           ],
           "horse_id": "0053531",
+          "horse_weight": 503.0,
+          "horse_weight_change": 0.0,
+          "previous_weight": 503.0,
+          "average_weight": 502.0,
           "jockey_stats_1y": {
             "starts": 394,
             "wins": 45,
@@ -1709,8 +1822,6 @@
             "quinella_rate": 0.12121212121212122,
             "place_rate": 0.21212121212121213
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.0318181818,
@@ -1841,6 +1952,10 @@
             8
           ],
           "horse_id": "0054059",
+          "horse_weight": 502.0,
+          "horse_weight_change": 7.0,
+          "previous_weight": 495.0,
+          "average_weight": 499.0,
           "jockey_stats_1y": {
             "starts": 140,
             "wins": 5,
@@ -1859,8 +1974,6 @@
             "quinella_rate": 0.20430107526881722,
             "place_rate": 0.31989247311827956
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1333333333,
             0.0388888889,
@@ -1991,6 +2104,10 @@
             9
           ],
           "horse_id": "0055488",
+          "horse_weight": 513.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 512.0,
+          "average_weight": 509.0,
           "jockey_stats_1y": {
             "starts": 419,
             "wins": 28,
@@ -2009,8 +2126,6 @@
             "quinella_rate": 0.23937360178970918,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0583333333,
@@ -2141,6 +2256,10 @@
             9
           ],
           "horse_id": "0053585",
+          "horse_weight": 407.0,
+          "horse_weight_change": -11.0,
+          "previous_weight": 418.0,
+          "average_weight": 421.0,
           "jockey_stats_1y": {
             "starts": 296,
             "wins": 27,
@@ -2159,8 +2278,6 @@
             "quinella_rate": 0.16923076923076924,
             "place_rate": 0.2523076923076923
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1,
             0.0291666667,
@@ -2289,6 +2406,10 @@
             4
           ],
           "horse_id": "0057820",
+          "horse_weight": 520.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 518.0,
+          "average_weight": 510.0,
           "jockey_stats_1y": {
             "starts": 678,
             "wins": 138,
@@ -2307,8 +2428,6 @@
             "quinella_rate": 0.05844155844155844,
             "place_rate": 0.1038961038961039
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0583333333,
@@ -2439,6 +2558,10 @@
             3
           ],
           "horse_id": "0053938",
+          "horse_weight": 448.0,
+          "horse_weight_change": -5.0,
+          "previous_weight": 453.0,
+          "average_weight": 447.0,
           "jockey_stats_1y": {
             "starts": 337,
             "wins": 11,
@@ -2457,8 +2580,6 @@
             "quinella_rate": 0.2126984126984127,
             "place_rate": 0.30793650793650795
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2461538462,
             0.0269230769,
@@ -2588,6 +2709,10 @@
             5
           ],
           "horse_id": "0054170",
+          "horse_weight": 465.0,
+          "horse_weight_change": -10.0,
+          "previous_weight": 475.0,
+          "average_weight": 471.0,
           "jockey_stats_1y": {
             "starts": 402,
             "wins": 33,
@@ -2606,8 +2731,6 @@
             "quinella_rate": 0.1806020066889632,
             "place_rate": 0.28762541806020064
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -2738,6 +2861,10 @@
             9
           ],
           "horse_id": "0054463",
+          "horse_weight": 457.0,
+          "horse_weight_change": -6.0,
+          "previous_weight": 463.0,
+          "average_weight": 463.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 10,
@@ -2756,8 +2883,6 @@
             "quinella_rate": 0.1724137931034483,
             "place_rate": 0.22844827586206898
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.12,
             0.035,
@@ -2888,6 +3013,10 @@
             1
           ],
           "horse_id": "0055127",
+          "horse_weight": 535.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 536.0,
+          "average_weight": 533.0,
           "jockey_stats_1y": {
             "starts": 554,
             "wins": 81,
@@ -2906,8 +3035,6 @@
             "quinella_rate": 0.20430107526881722,
             "place_rate": 0.31989247311827956
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1333333333,
             0.0388888889,
@@ -3038,6 +3165,10 @@
             5
           ],
           "horse_id": "0055183",
+          "horse_weight": 504.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 503.0,
+          "average_weight": 503.0,
           "jockey_stats_1y": {
             "starts": 451,
             "wins": 24,
@@ -3056,8 +3187,6 @@
             "quinella_rate": 0.1720183486238532,
             "place_rate": 0.23853211009174313
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.15,
             0.04375,
@@ -3188,6 +3317,10 @@
             6
           ],
           "horse_id": "0053040",
+          "horse_weight": 495.0,
+          "horse_weight_change": -7.0,
+          "previous_weight": 502.0,
+          "average_weight": 500.0,
           "jockey_stats_1y": {
             "starts": 435,
             "wins": 44,
@@ -3206,8 +3339,6 @@
             "quinella_rate": 0.24803149606299213,
             "place_rate": 0.33070866141732286
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2444444444,
             0.0388888889,
@@ -3312,11 +3443,98 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                4
+              ],
+              "odds": 11.7
+            },
+            {
+              "numbers": [
+                9
+              ],
+              "odds": 1.6
+            },
+            {
+              "numbers": [
+                11
+              ],
+              "odds": 1.9
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                4,
+                9
+              ],
+              "odds": 18.7
+            },
+            {
+              "numbers": [
+                4,
+                11
+              ],
+              "odds": 25.4
+            },
+            {
+              "numbers": [
+                9,
+                11
+              ],
+              "odds": 5.2
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                4,
+                9,
+                11
+              ],
+              "odds": 94.1
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=2",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "busan",
@@ -3356,6 +3574,10 @@
             5
           ],
           "horse_id": "0053662",
+          "horse_weight": 516.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 515.0,
+          "average_weight": 514.0,
           "jockey_stats_1y": {
             "starts": 435,
             "wins": 44,
@@ -3374,8 +3596,6 @@
             "quinella_rate": 0.23937360178970918,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3875,
             0.146875,
@@ -3506,6 +3726,10 @@
             2
           ],
           "horse_id": "0053805",
+          "horse_weight": 499.0,
+          "horse_weight_change": 13.0,
+          "previous_weight": 486.0,
+          "average_weight": 488.0,
           "jockey_stats_1y": {
             "starts": 321,
             "wins": 36,
@@ -3524,8 +3748,6 @@
             "quinella_rate": 0.11067193675889328,
             "place_rate": 0.22134387351778656
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.42,
             0.235,
@@ -3656,6 +3878,10 @@
             5
           ],
           "horse_id": "0060355",
+          "horse_weight": 465.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 464.0,
+          "average_weight": 459.0,
           "jockey_stats_1y": {
             "starts": 394,
             "wins": 45,
@@ -3674,8 +3900,6 @@
             "quinella_rate": 0.24842767295597484,
             "place_rate": 0.3522012578616352
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.32,
             0.035,
@@ -3806,6 +4030,10 @@
             6
           ],
           "horse_id": "0053056",
+          "horse_weight": 482.0,
+          "horse_weight_change": 3.0,
+          "previous_weight": 479.0,
+          "average_weight": 481.0,
           "jockey_stats_1y": {
             "starts": 419,
             "wins": 28,
@@ -3824,8 +4052,6 @@
             "quinella_rate": 0.1720183486238532,
             "place_rate": 0.23853211009174313
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3466666667,
             0.09,
@@ -3956,6 +4182,10 @@
             6
           ],
           "horse_id": "0047077",
+          "horse_weight": 408.0,
+          "horse_weight_change": -5.0,
+          "previous_weight": 413.0,
+          "average_weight": 411.0,
           "jockey_stats_1y": {
             "starts": 678,
             "wins": 138,
@@ -3974,8 +4204,6 @@
             "quinella_rate": 0.16923076923076924,
             "place_rate": 0.2523076923076923
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2666666667,
             0.1125,
@@ -4106,6 +4334,10 @@
             7
           ],
           "horse_id": "0047183",
+          "horse_weight": 449.0,
+          "horse_weight_change": 4.0,
+          "previous_weight": 445.0,
+          "average_weight": 440.0,
           "jockey_stats_1y": {
             "starts": 234,
             "wins": 7,
@@ -4124,8 +4356,6 @@
             "quinella_rate": 0.1724137931034483,
             "place_rate": 0.22844827586206898
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.0857142857,
             0.025,
@@ -4256,6 +4486,10 @@
             3
           ],
           "horse_id": "0045420",
+          "horse_weight": 485.0,
+          "horse_weight_change": 8.0,
+          "previous_weight": 477.0,
+          "average_weight": 469.0,
           "jockey_stats_1y": null,
           "trainer_stats_1y": {
             "starts": 222,
@@ -4266,8 +4500,6 @@
             "quinella_rate": 0.1036036036036036,
             "place_rate": 0.16216216216216217
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1777777778,
             0.0194444444,
@@ -4398,6 +4630,10 @@
             4
           ],
           "horse_id": "0054174",
+          "horse_weight": 479.0,
+          "horse_weight_change": -5.0,
+          "previous_weight": 484.0,
+          "average_weight": 468.0,
           "jockey_stats_1y": {
             "starts": 554,
             "wins": 81,
@@ -4416,8 +4652,6 @@
             "quinella_rate": 0.20430107526881722,
             "place_rate": 0.31989247311827956
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.6833333333,
             0.0291666667,
@@ -4548,6 +4782,10 @@
             3
           ],
           "horse_id": "0060821",
+          "horse_weight": 500.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 498.0,
+          "average_weight": 495.0,
           "jockey_stats_1y": {
             "starts": 418,
             "wins": 49,
@@ -4566,8 +4804,6 @@
             "quinella_rate": 0.15046296296296297,
             "place_rate": 0.2175925925925926
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4333333333,
             0.1125,
@@ -4672,11 +4908,96 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                9
+              ],
+              "odds": 2.4
+            },
+            {
+              "numbers": [
+                5
+              ],
+              "odds": 2.8
+            },
+            {
+              "numbers": [
+                1
+              ],
+              "odds": 2.8
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                5,
+                9
+              ],
+              "odds": 13.0
+            },
+            {
+              "numbers": [
+                1,
+                9
+              ],
+              "odds": 9.8
+            },
+            {
+              "numbers": [
+                1,
+                5
+              ],
+              "odds": 13.1
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                1,
+                5,
+                9
+              ],
+              "odds": 134.1
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=3",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "busan",
@@ -4684,9 +5005,9 @@
       "date": "20261211",
       "race_no": 4,
       "distance": 1800,
-      "start_time": "13:45",
+      "start_time": "13:50",
       "grade": "국5등급",
-      "title": "국5등급 · 1800M · 13:45",
+      "title": "국5등급 · 1800M · 13:50",
       "horses": [
         {
           "number": 1,
@@ -4716,6 +5037,10 @@
             2
           ],
           "horse_id": "0054220",
+          "horse_weight": 468.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 470.0,
+          "average_weight": 478.0,
           "jockey_stats_1y": {
             "starts": 356,
             "wins": 78,
@@ -4734,8 +5059,6 @@
             "quinella_rate": 0.33112582781456956,
             "place_rate": 0.48344370860927155
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5636363636,
             0.1227272727,
@@ -4866,6 +5189,10 @@
             8
           ],
           "horse_id": "0058202",
+          "horse_weight": 445.0,
+          "horse_weight_change": -4.0,
+          "previous_weight": 449.0,
+          "average_weight": 457.0,
           "jockey_stats_1y": {
             "starts": 128,
             "wins": 3,
@@ -4884,8 +5211,6 @@
             "quinella_rate": 0.24803149606299213,
             "place_rate": 0.33070866141732286
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.22,
             0.035,
@@ -5016,6 +5341,10 @@
             9
           ],
           "horse_id": "0051248",
+          "horse_weight": 478.0,
+          "horse_weight_change": 0.0,
+          "previous_weight": 478.0,
+          "average_weight": 471.0,
           "jockey_stats_1y": null,
           "trainer_stats_1y": {
             "starts": 462,
@@ -5026,8 +5355,6 @@
             "quinella_rate": 0.05844155844155844,
             "place_rate": 0.1038961038961039
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1157894737,
             0.0184210526,
@@ -5158,6 +5485,10 @@
             7
           ],
           "horse_id": "0053374",
+          "horse_weight": 476.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 474.0,
+          "average_weight": 469.0,
           "jockey_stats_1y": {
             "starts": 234,
             "wins": 7,
@@ -5176,8 +5507,6 @@
             "quinella_rate": 0.20430107526881722,
             "place_rate": 0.31989247311827956
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2133333333,
             0.09,
@@ -5308,6 +5637,10 @@
             7
           ],
           "horse_id": "0051348",
+          "horse_weight": 483.0,
+          "horse_weight_change": 15.0,
+          "previous_weight": 468.0,
+          "average_weight": 477.0,
           "jockey_stats_1y": {
             "starts": 337,
             "wins": 11,
@@ -5326,8 +5659,6 @@
             "quinella_rate": 0.20304568527918782,
             "place_rate": 0.3401015228426396
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.12,
             0.035,
@@ -5458,6 +5789,10 @@
             5
           ],
           "horse_id": "0051312",
+          "horse_weight": 479.0,
+          "horse_weight_change": 0.0,
+          "previous_weight": 479.0,
+          "average_weight": 476.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 10,
@@ -5476,8 +5811,6 @@
             "quinella_rate": 0.1806020066889632,
             "place_rate": 0.28762541806020064
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.2136363636,
@@ -5608,6 +5941,10 @@
             1
           ],
           "horse_id": "0051713",
+          "horse_weight": 485.0,
+          "horse_weight_change": -9.0,
+          "previous_weight": 494.0,
+          "average_weight": 494.0,
           "jockey_stats_1y": {
             "starts": 140,
             "wins": 5,
@@ -5626,8 +5963,6 @@
             "quinella_rate": 0.1720183486238532,
             "place_rate": 0.23853211009174313
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2285714286,
             0.0964285714,
@@ -5743,7 +6078,7 @@
           "training_count": 10,
           "interval_weeks": 10,
           "gear": "Triabit",
-          "note": "",
+          "note": "말취소",
           "starts_1y": 20,
           "wins_1y": 1,
           "seconds_1y": 2,
@@ -5758,6 +6093,10 @@
             8
           ],
           "horse_id": "0051765",
+          "horse_weight": 456.0,
+          "horse_weight_change": -5.0,
+          "previous_weight": 461.0,
+          "average_weight": 466.0,
           "jockey_stats_1y": {
             "starts": 259,
             "wins": 22,
@@ -5776,8 +6115,6 @@
             "quinella_rate": 0.14150943396226415,
             "place_rate": 0.2169811320754717
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2461538462,
             0.0269230769,
@@ -5908,6 +6245,10 @@
             8
           ],
           "horse_id": "0060787",
+          "horse_weight": 533.0,
+          "horse_weight_change": 12.0,
+          "previous_weight": 521.0,
+          "average_weight": 525.0,
           "jockey_stats_1y": {
             "starts": 554,
             "wins": 81,
@@ -5926,8 +6267,6 @@
             "quinella_rate": 0.24187725631768953,
             "place_rate": 0.34657039711191334
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3142857143,
             0.1928571429,
@@ -6058,6 +6397,10 @@
             5
           ],
           "horse_id": "0055500",
+          "horse_weight": 485.0,
+          "horse_weight_change": 3.0,
+          "previous_weight": 482.0,
+          "average_weight": 484.0,
           "jockey_stats_1y": {
             "starts": 402,
             "wins": 33,
@@ -6076,8 +6419,6 @@
             "quinella_rate": 0.23937360178970918,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.32,
             0.035,
@@ -6182,11 +6523,96 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                10
+              ],
+              "odds": 2.3
+            },
+            {
+              "numbers": [
+                5
+              ],
+              "odds": 9.2
+            },
+            {
+              "numbers": [
+                9
+              ],
+              "odds": 1.3
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                5,
+                10
+              ],
+              "odds": 33.2
+            },
+            {
+              "numbers": [
+                9,
+                10
+              ],
+              "odds": 3.8
+            },
+            {
+              "numbers": [
+                5,
+                9
+              ],
+              "odds": 24.0
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                5,
+                9,
+                10
+              ],
+              "odds": 203.5
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=4",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "busan",
@@ -6226,6 +6652,10 @@
             7
           ],
           "horse_id": "0053814",
+          "horse_weight": 463.0,
+          "horse_weight_change": 9.0,
+          "previous_weight": 454.0,
+          "average_weight": 453.0,
           "jockey_stats_1y": {
             "starts": 140,
             "wins": 5,
@@ -6244,8 +6674,6 @@
             "quinella_rate": 0.19444444444444445,
             "place_rate": 0.32407407407407407
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1571428571,
             0.025,
@@ -6376,6 +6804,10 @@
             1
           ],
           "horse_id": "0053636",
+          "horse_weight": 488.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 489.0,
+          "average_weight": 486.0,
           "jockey_stats_1y": {
             "starts": 337,
             "wins": 11,
@@ -6394,8 +6826,6 @@
             "quinella_rate": 0.15046296296296297,
             "place_rate": 0.2175925925925926
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3230769231,
             0.1038461538,
@@ -6526,6 +6956,10 @@
             2
           ],
           "horse_id": "0051939",
+          "horse_weight": 501.0,
+          "horse_weight_change": 9.0,
+          "previous_weight": 492.0,
+          "average_weight": 482.0,
           "jockey_stats_1y": {
             "starts": 259,
             "wins": 22,
@@ -6544,8 +6978,6 @@
             "quinella_rate": 0.2297734627831715,
             "place_rate": 0.3042071197411003
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.025,
@@ -6676,6 +7108,10 @@
             2
           ],
           "horse_id": "0053186",
+          "horse_weight": 496.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 494.0,
+          "average_weight": 498.0,
           "jockey_stats_1y": {
             "starts": 678,
             "wins": 138,
@@ -6694,8 +7130,6 @@
             "quinella_rate": 0.24842767295597484,
             "place_rate": 0.3522012578616352
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.42,
             0.135,
@@ -6826,6 +7260,10 @@
             2
           ],
           "horse_id": "0051728",
+          "horse_weight": 492.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 487.0,
+          "average_weight": 483.0,
           "jockey_stats_1y": {
             "starts": 402,
             "wins": 33,
@@ -6844,8 +7282,6 @@
             "quinella_rate": 0.24803149606299213,
             "place_rate": 0.33070866141732286
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2444444444,
             0.0388888889,
@@ -6976,6 +7412,10 @@
             1
           ],
           "horse_id": "0052992",
+          "horse_weight": 462.0,
+          "horse_weight_change": -8.0,
+          "previous_weight": 470.0,
+          "average_weight": 466.0,
           "jockey_stats_1y": {
             "starts": 418,
             "wins": 49,
@@ -6994,8 +7434,6 @@
             "quinella_rate": 0.1806020066889632,
             "place_rate": 0.28762541806020064
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3230769231,
             0.1038461538,
@@ -7125,6 +7563,10 @@
             3
           ],
           "horse_id": "0058485",
+          "horse_weight": 484.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 486.0,
+          "average_weight": 478.0,
           "jockey_stats_1y": {
             "starts": 435,
             "wins": 44,
@@ -7143,8 +7585,6 @@
             "quinella_rate": 0.23937360178970918,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3666666667,
             0.225,
@@ -7275,6 +7715,10 @@
             6
           ],
           "horse_id": "0051682",
+          "horse_weight": 486.0,
+          "horse_weight_change": -11.0,
+          "previous_weight": 497.0,
+          "average_weight": 487.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 13,
@@ -7293,8 +7737,6 @@
             "quinella_rate": 0.05844155844155844,
             "place_rate": 0.1038961038961039
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.0571428571,
             0.0166666667,
@@ -7425,6 +7867,10 @@
             3
           ],
           "horse_id": "0051500",
+          "horse_weight": 484.0,
+          "horse_weight_change": -8.0,
+          "previous_weight": 492.0,
+          "average_weight": 486.0,
           "jockey_stats_1y": null,
           "trainer_stats_1y": {
             "starts": 222,
@@ -7435,8 +7881,6 @@
             "quinella_rate": 0.1036036036036036,
             "place_rate": 0.16216216216216217
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1571428571,
             0.025,
@@ -7567,6 +8011,10 @@
             10
           ],
           "horse_id": "0042912",
+          "horse_weight": 496.0,
+          "horse_weight_change": -4.0,
+          "previous_weight": 500.0,
+          "average_weight": 499.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 10,
@@ -7585,8 +8033,6 @@
             "quinella_rate": 0.05844155844155844,
             "place_rate": 0.1038961038961039
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1230769231,
             0.0134615385,
@@ -7717,6 +8163,10 @@
             5
           ],
           "horse_id": "0053525",
+          "horse_weight": 467.0,
+          "horse_weight_change": 4.0,
+          "previous_weight": 463.0,
+          "average_weight": 468.0,
           "jockey_stats_1y": {
             "starts": 321,
             "wins": 36,
@@ -7735,8 +8185,6 @@
             "quinella_rate": 0.18412698412698414,
             "place_rate": 0.2857142857142857
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3555555556,
             0.15,
@@ -7841,11 +8289,98 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                6
+              ],
+              "odds": 2.5
+            },
+            {
+              "numbers": [
+                4
+              ],
+              "odds": 1.4
+            },
+            {
+              "numbers": [
+                2
+              ],
+              "odds": 2.0
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                4,
+                6
+              ],
+              "odds": 5.7
+            },
+            {
+              "numbers": [
+                2,
+                6
+              ],
+              "odds": 8.5
+            },
+            {
+              "numbers": [
+                2,
+                4
+              ],
+              "odds": 5.1
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                4,
+                6
+              ],
+              "odds": 35.9
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=5",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "busan",
@@ -7885,6 +8420,10 @@
             8
           ],
           "horse_id": "0052101",
+          "horse_weight": 473.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 468.0,
+          "average_weight": 461.0,
           "jockey_stats_1y": {
             "starts": 394,
             "wins": 45,
@@ -7903,8 +8442,6 @@
             "quinella_rate": 0.12121212121212122,
             "place_rate": 0.21212121212121213
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3444444444,
             0.075,
@@ -8035,6 +8572,10 @@
             5
           ],
           "horse_id": "0053841",
+          "horse_weight": 493.0,
+          "horse_weight_change": 10.0,
+          "previous_weight": 483.0,
+          "average_weight": 479.0,
           "jockey_stats_1y": {
             "starts": 140,
             "wins": 5,
@@ -8053,8 +8594,6 @@
             "quinella_rate": 0.23937360178970918,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3230769231,
             0.0269230769,
@@ -8185,6 +8724,10 @@
             2
           ],
           "horse_id": "0053907",
+          "horse_weight": 483.0,
+          "horse_weight_change": 7.0,
+          "previous_weight": 476.0,
+          "average_weight": 477.0,
           "jockey_stats_1y": {
             "starts": 435,
             "wins": 44,
@@ -8203,8 +8746,6 @@
             "quinella_rate": 0.1393188854489164,
             "place_rate": 0.21981424148606812
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.0269230769,
@@ -8335,6 +8876,10 @@
             6
           ],
           "horse_id": "0051053",
+          "horse_weight": 463.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 462.0,
+          "average_weight": 454.0,
           "jockey_stats_1y": {
             "starts": 128,
             "wins": 3,
@@ -8353,8 +8898,6 @@
             "quinella_rate": 0.15046296296296297,
             "place_rate": 0.2175925925925926
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.21,
             0.0675,
@@ -8485,6 +9028,10 @@
             4
           ],
           "horse_id": "0054679",
+          "horse_weight": 524.0,
+          "horse_weight_change": 12.0,
+          "previous_weight": 512.0,
+          "average_weight": 504.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 13,
@@ -8503,8 +9050,6 @@
             "quinella_rate": 0.18412698412698414,
             "place_rate": 0.2857142857142857
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0318181818,
@@ -8635,6 +9180,10 @@
             3
           ],
           "horse_id": "0053379",
+          "horse_weight": 511.0,
+          "horse_weight_change": 18.0,
+          "previous_weight": 493.0,
+          "average_weight": 503.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 10,
@@ -8653,8 +9202,6 @@
             "quinella_rate": 0.14150943396226415,
             "place_rate": 0.2169811320754717
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5166666667,
             0.1125,
@@ -8783,6 +9330,10 @@
             1
           ],
           "horse_id": "0053219",
+          "horse_weight": 469.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 468.0,
+          "average_weight": 470.0,
           "jockey_stats_1y": {
             "starts": 678,
             "wins": 138,
@@ -8801,8 +9352,6 @@
             "quinella_rate": 0.20430107526881722,
             "place_rate": 0.31989247311827956
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5333333333,
             0.225,
@@ -8933,6 +9482,10 @@
             1
           ],
           "horse_id": "0055181",
+          "horse_weight": 491.0,
+          "horse_weight_change": 3.0,
+          "previous_weight": 488.0,
+          "average_weight": 493.0,
           "jockey_stats_1y": {
             "starts": 402,
             "wins": 33,
@@ -8951,8 +9504,6 @@
             "quinella_rate": 0.1720183486238532,
             "place_rate": 0.23853211009174313
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.1227272727,
@@ -9083,6 +9634,10 @@
             3
           ],
           "horse_id": "0057801",
+          "horse_weight": 483.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 478.0,
+          "average_weight": 474.0,
           "jockey_stats_1y": {
             "starts": 321,
             "wins": 36,
@@ -9101,8 +9656,6 @@
             "quinella_rate": 0.3,
             "place_rate": 0.4222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4666666667,
             0.0388888889,
@@ -9233,6 +9786,10 @@
             9
           ],
           "horse_id": "0051564",
+          "horse_weight": 481.0,
+          "horse_weight_change": -3.0,
+          "previous_weight": 484.0,
+          "average_weight": 480.0,
           "jockey_stats_1y": {
             "starts": 419,
             "wins": 28,
@@ -9251,8 +9808,6 @@
             "quinella_rate": 0.21285140562248997,
             "place_rate": 0.28112449799196787
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0964285714,
@@ -9383,6 +9938,10 @@
             6
           ],
           "horse_id": "0053848",
+          "horse_weight": 473.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 474.0,
+          "average_weight": 475.0,
           "jockey_stats_1y": {
             "starts": 234,
             "wins": 7,
@@ -9401,8 +9960,6 @@
             "quinella_rate": 0.33112582781456956,
             "place_rate": 0.48344370860927155
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0964285714,
@@ -9507,11 +10064,98 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                7
+              ],
+              "odds": 1.0
+            },
+            {
+              "numbers": [
+                8
+              ],
+              "odds": 2.8
+            },
+            {
+              "numbers": [
+                3
+              ],
+              "odds": 4.3
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                7,
+                8
+              ],
+              "odds": 3.2
+            },
+            {
+              "numbers": [
+                3,
+                7
+              ],
+              "odds": 5.3
+            },
+            {
+              "numbers": [
+                3,
+                8
+              ],
+              "odds": 30.2
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                3,
+                7,
+                8
+              ],
+              "odds": 41.9
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=6",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "busan",
@@ -9551,6 +10195,10 @@
             3
           ],
           "horse_id": "0053485",
+          "horse_weight": 441.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 443.0,
+          "average_weight": 440.0,
           "jockey_stats_1y": {
             "starts": 678,
             "wins": 138,
@@ -9569,8 +10217,6 @@
             "quinella_rate": 0.33112582781456956,
             "place_rate": 0.48344370860927155
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4666666667,
             0.2611111111,
@@ -9701,6 +10347,10 @@
             1
           ],
           "horse_id": "0054111",
+          "horse_weight": 482.0,
+          "horse_weight_change": 0.0,
+          "previous_weight": 482.0,
+          "average_weight": 478.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 10,
@@ -9719,8 +10369,6 @@
             "quinella_rate": 0.14150943396226415,
             "place_rate": 0.2169811320754717
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.16875,
@@ -9851,6 +10499,10 @@
             10
           ],
           "horse_id": "0046126",
+          "horse_weight": 461.0,
+          "horse_weight_change": -5.0,
+          "previous_weight": 466.0,
+          "average_weight": 462.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 13,
@@ -9869,8 +10521,6 @@
             "quinella_rate": 0.05844155844155844,
             "place_rate": 0.1038961038961039
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1454545455,
             0.0613636364,
@@ -10001,6 +10651,10 @@
             1
           ],
           "horse_id": "0053004",
+          "horse_weight": 459.0,
+          "horse_weight_change": 11.0,
+          "previous_weight": 448.0,
+          "average_weight": 457.0,
           "jockey_stats_1y": {
             "starts": 435,
             "wins": 44,
@@ -10019,8 +10673,6 @@
             "quinella_rate": 0.18412698412698414,
             "place_rate": 0.2857142857142857
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4333333333,
             0.1958333333,
@@ -10151,6 +10803,10 @@
             1
           ],
           "horse_id": "0054114",
+          "horse_weight": 451.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 450.0,
+          "average_weight": 454.0,
           "jockey_stats_1y": {
             "starts": 418,
             "wins": 49,
@@ -10169,8 +10825,6 @@
             "quinella_rate": 0.24803149606299213,
             "place_rate": 0.33070866141732286
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3230769231,
             0.1807692308,
@@ -10301,6 +10955,10 @@
             6
           ],
           "horse_id": "0054050",
+          "horse_weight": 479.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 481.0,
+          "average_weight": 497.0,
           "jockey_stats_1y": {
             "starts": 554,
             "wins": 81,
@@ -10319,8 +10977,6 @@
             "quinella_rate": 0.3,
             "place_rate": 0.4222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.16875,
@@ -10451,6 +11107,10 @@
             8
           ],
           "horse_id": "1412179",
+          "horse_weight": 484.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 483.0,
+          "average_weight": 471.0,
           "jockey_stats_1y": {
             "starts": 259,
             "wins": 22,
@@ -10469,8 +11129,6 @@
             "quinella_rate": 0.2126984126984127,
             "place_rate": 0.30793650793650795
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.08,
             0.0233333333,
@@ -10601,6 +11259,10 @@
             5
           ],
           "horse_id": "0053364",
+          "horse_weight": 492.0,
+          "horse_weight_change": 15.0,
+          "previous_weight": 477.0,
+          "average_weight": 488.0,
           "jockey_stats_1y": {
             "starts": 321,
             "wins": 36,
@@ -10619,8 +11281,6 @@
             "quinella_rate": 0.11067193675889328,
             "place_rate": 0.22134387351778656
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.16875,
@@ -10751,6 +11411,10 @@
             11
           ],
           "horse_id": "0053960",
+          "horse_weight": 510.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 511.0,
+          "average_weight": 507.0,
           "jockey_stats_1y": {
             "starts": 451,
             "wins": 24,
@@ -10769,8 +11433,6 @@
             "quinella_rate": 0.23937360178970918,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.1038461538,
@@ -10901,6 +11563,10 @@
             4
           ],
           "horse_id": "0053929",
+          "horse_weight": 496.0,
+          "horse_weight_change": 12.0,
+          "previous_weight": 484.0,
+          "average_weight": 490.0,
           "jockey_stats_1y": {
             "starts": 296,
             "wins": 27,
@@ -10919,8 +11585,6 @@
             "quinella_rate": 0.2297734627831715,
             "place_rate": 0.3042071197411003
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3555555556,
             0.2611111111,
@@ -11051,6 +11715,10 @@
             6
           ],
           "horse_id": "0055124",
+          "horse_weight": 475.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 474.0,
+          "average_weight": 470.0,
           "jockey_stats_1y": {
             "starts": 356,
             "wins": 78,
@@ -11069,8 +11737,6 @@
             "quinella_rate": 0.24842767295597484,
             "place_rate": 0.3522012578616352
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.29375,
@@ -11175,11 +11841,98 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                4
+              ],
+              "odds": 3.3
+            },
+            {
+              "numbers": [
+                2
+              ],
+              "odds": 1.8
+            },
+            {
+              "numbers": [
+                10
+              ],
+              "odds": 3.2
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                4
+              ],
+              "odds": 13.0
+            },
+            {
+              "numbers": [
+                4,
+                10
+              ],
+              "odds": 19.1
+            },
+            {
+              "numbers": [
+                2,
+                10
+              ],
+              "odds": 7.0
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                4,
+                10
+              ],
+              "odds": 119.7
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=7",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "busan",
@@ -11219,6 +11972,10 @@
             7
           ],
           "horse_id": "1412358",
+          "horse_weight": 514.0,
+          "horse_weight_change": 6.0,
+          "previous_weight": 508.0,
+          "average_weight": 495.0,
           "jockey_stats_1y": {
             "starts": 451,
             "wins": 24,
@@ -11237,8 +11994,6 @@
             "quinella_rate": 0.12121212121212122,
             "place_rate": 0.21212121212121213
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1,
             0.0291666667,
@@ -11369,6 +12124,10 @@
             2
           ],
           "horse_id": "0047177",
+          "horse_weight": 466.0,
+          "horse_weight_change": -4.0,
+          "previous_weight": 470.0,
+          "average_weight": 452.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 10,
@@ -11387,8 +12146,6 @@
             "quinella_rate": 0.11067193675889328,
             "place_rate": 0.22134387351778656
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1684210526,
             0.0184210526,
@@ -11519,6 +12276,10 @@
             8
           ],
           "horse_id": "0060841",
+          "horse_weight": 481.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 482.0,
+          "average_weight": 483.0,
           "jockey_stats_1y": null,
           "trainer_stats_1y": {
             "starts": 222,
@@ -11529,8 +12290,6 @@
             "quinella_rate": 0.1036036036036036,
             "place_rate": 0.16216216216216217
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.0857142857,
             0.025,
@@ -11661,6 +12420,10 @@
             2
           ],
           "horse_id": "0053813",
+          "horse_weight": 564.0,
+          "horse_weight_change": 18.0,
+          "previous_weight": 546.0,
+          "average_weight": 542.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 13,
@@ -11679,8 +12442,6 @@
             "quinella_rate": 0.2204724409448819,
             "place_rate": 0.33070866141732286
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.22,
             0.035,
@@ -11811,6 +12572,10 @@
             5
           ],
           "horse_id": "0058203",
+          "horse_weight": 452.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 451.0,
+          "average_weight": 438.0,
           "jockey_stats_1y": {
             "starts": 402,
             "wins": 33,
@@ -11829,8 +12594,6 @@
             "quinella_rate": 0.23937360178970918,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1375,
             0.084375,
@@ -11961,6 +12724,10 @@
             5
           ],
           "horse_id": "0052436",
+          "horse_weight": 505.0,
+          "horse_weight_change": -8.0,
+          "previous_weight": 513.0,
+          "average_weight": 497.0,
           "jockey_stats_1y": {
             "starts": 394,
             "wins": 45,
@@ -11979,8 +12746,6 @@
             "quinella_rate": 0.20430107526881722,
             "place_rate": 0.31989247311827956
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.1227272727,
@@ -12111,6 +12876,10 @@
             7
           ],
           "horse_id": "0050799",
+          "horse_weight": 450.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 445.0,
+          "average_weight": 445.0,
           "jockey_stats_1y": {
             "starts": 418,
             "wins": 49,
@@ -12129,8 +12898,6 @@
             "quinella_rate": 0.15046296296296297,
             "place_rate": 0.2175925925925926
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1571428571,
             0.0964285714,
@@ -12261,6 +13028,10 @@
             2
           ],
           "horse_id": "0053285",
+          "horse_weight": 495.0,
+          "horse_weight_change": -8.0,
+          "previous_weight": 503.0,
+          "average_weight": 496.0,
           "jockey_stats_1y": {
             "starts": 554,
             "wins": 81,
@@ -12279,8 +13050,6 @@
             "quinella_rate": 0.1393188854489164,
             "place_rate": 0.21981424148606812
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.48,
             0.1566666667,
@@ -12411,6 +13180,10 @@
             1
           ],
           "horse_id": "0053130",
+          "horse_weight": 495.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 493.0,
+          "average_weight": 487.0,
           "jockey_stats_1y": {
             "starts": 356,
             "wins": 78,
@@ -12429,8 +13202,6 @@
             "quinella_rate": 0.14150943396226415,
             "place_rate": 0.2169811320754717
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5166666667,
             0.2791666667,
@@ -12560,6 +13331,10 @@
             5
           ],
           "horse_id": "0056561",
+          "horse_weight": 509.0,
+          "horse_weight_change": 6.0,
+          "previous_weight": 503.0,
+          "average_weight": 503.0,
           "jockey_stats_1y": {
             "starts": 678,
             "wins": 138,
@@ -12578,8 +13353,6 @@
             "quinella_rate": 0.33112582781456956,
             "place_rate": 0.48344370860927155
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4571428571,
             0.3357142857,
@@ -12684,11 +13457,97 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                6
+              ],
+              "odds": 1.7
+            },
+            {
+              "numbers": [
+                9
+              ],
+              "odds": 1.5
+            },
+            {
+              "numbers": [
+                7
+              ],
+              "odds": 2.6
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                6,
+                9
+              ],
+              "odds": 4.7
+            },
+            {
+              "numbers": [
+                6,
+                7
+              ],
+              "odds": 11.5
+            },
+            {
+              "numbers": [
+                7,
+                9
+              ],
+              "odds": 7.9
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                6,
+                7,
+                9
+              ],
+              "odds": 59.7
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=8",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "busan",
@@ -12728,6 +13587,10 @@
             2
           ],
           "horse_id": "0042439",
+          "horse_weight": 474.0,
+          "horse_weight_change": 8.0,
+          "previous_weight": 466.0,
+          "average_weight": 469.0,
           "jockey_stats_1y": {
             "starts": 234,
             "wins": 7,
@@ -12746,8 +13609,6 @@
             "quinella_rate": 0.15046296296296297,
             "place_rate": 0.2175925925925926
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2285714286,
             0.0964285714,
@@ -12878,6 +13739,10 @@
             4
           ],
           "horse_id": "0060356",
+          "horse_weight": 476.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 478.0,
+          "average_weight": 475.0,
           "jockey_stats_1y": {
             "starts": 435,
             "wins": 44,
@@ -12896,8 +13761,6 @@
             "quinella_rate": 0.20304568527918782,
             "place_rate": 0.3401015228426396
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4727272727,
             0.1227272727,
@@ -13028,6 +13891,10 @@
             5
           ],
           "horse_id": "0044191",
+          "horse_weight": 478.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 476.0,
+          "average_weight": 471.0,
           "jockey_stats_1y": {
             "starts": 394,
             "wins": 45,
@@ -13046,8 +13913,6 @@
             "quinella_rate": 0.12121212121212122,
             "place_rate": 0.21212121212121213
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2363636364,
             0.0613636364,
@@ -13178,6 +14043,10 @@
             5
           ],
           "horse_id": "0054051",
+          "horse_weight": 529.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 531.0,
+          "average_weight": 517.0,
           "jockey_stats_1y": {
             "starts": 296,
             "wins": 27,
@@ -13196,8 +14065,6 @@
             "quinella_rate": 0.23937360178970918,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4769230769,
             0.3346153846,
@@ -13328,6 +14195,10 @@
             2
           ],
           "horse_id": "0051520",
+          "horse_weight": 501.0,
+          "horse_weight_change": -12.0,
+          "previous_weight": 513.0,
+          "average_weight": 517.0,
           "jockey_stats_1y": {
             "starts": 402,
             "wins": 33,
@@ -13346,8 +14217,6 @@
             "quinella_rate": 0.1720183486238532,
             "place_rate": 0.23853211009174313
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3818181818,
             0.0318181818,
@@ -13478,6 +14347,10 @@
             1
           ],
           "horse_id": "0060824",
+          "horse_weight": 495.0,
+          "horse_weight_change": 3.0,
+          "previous_weight": 492.0,
+          "average_weight": 493.0,
           "jockey_stats_1y": {
             "starts": 554,
             "wins": 81,
@@ -13496,8 +14369,6 @@
             "quinella_rate": 0.24187725631768953,
             "place_rate": 0.34657039711191334
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3818181818,
             0.1227272727,
@@ -13628,6 +14499,10 @@
             7
           ],
           "horse_id": "0047497",
+          "horse_weight": 482.0,
+          "horse_weight_change": -3.0,
+          "previous_weight": 485.0,
+          "average_weight": 477.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 13,
@@ -13646,8 +14521,6 @@
             "quinella_rate": 0.11067193675889328,
             "place_rate": 0.22134387351778656
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1466666667,
             0.0233333333,
@@ -13778,6 +14651,10 @@
             2
           ],
           "horse_id": "0047058",
+          "horse_weight": 465.0,
+          "horse_weight_change": -6.0,
+          "previous_weight": 471.0,
+          "average_weight": 464.0,
           "jockey_stats_1y": {
             "starts": 128,
             "wins": 3,
@@ -13796,8 +14673,6 @@
             "quinella_rate": 0.16923076923076924,
             "place_rate": 0.2523076923076923
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.1227272727,
@@ -13928,6 +14803,10 @@
             5
           ],
           "horse_id": "0046218",
+          "horse_weight": 446.0,
+          "horse_weight_change": 8.0,
+          "previous_weight": 438.0,
+          "average_weight": 453.0,
           "jockey_stats_1y": {
             "starts": 140,
             "wins": 5,
@@ -13946,8 +14825,6 @@
             "quinella_rate": 0.18412698412698414,
             "place_rate": 0.2857142857142857
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1909090909,
             0.0159090909,
@@ -14078,6 +14955,10 @@
             1
           ],
           "horse_id": "0053517",
+          "horse_weight": 471.0,
+          "horse_weight_change": -5.0,
+          "previous_weight": 476.0,
+          "average_weight": 471.0,
           "jockey_stats_1y": {
             "starts": 678,
             "wins": 138,
@@ -14096,8 +14977,6 @@
             "quinella_rate": 0.33112582781456956,
             "place_rate": 0.48344370860927155
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.62,
             0.435,
@@ -14228,6 +15107,10 @@
             1
           ],
           "horse_id": "0060357",
+          "horse_weight": 429.0,
+          "horse_weight_change": 0.0,
+          "previous_weight": 429.0,
+          "average_weight": 428.0,
           "jockey_stats_1y": {
             "starts": 321,
             "wins": 36,
@@ -14246,8 +15129,6 @@
             "quinella_rate": 0.3,
             "place_rate": 0.4222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3714285714,
             0.1678571429,
@@ -14352,11 +15233,98 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                10
+              ],
+              "odds": 1.2
+            },
+            {
+              "numbers": [
+                2
+              ],
+              "odds": 1.8
+            },
+            {
+              "numbers": [
+                6
+              ],
+              "odds": 2.0
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                10
+              ],
+              "odds": 3.2
+            },
+            {
+              "numbers": [
+                6,
+                10
+              ],
+              "odds": 2.7
+            },
+            {
+              "numbers": [
+                2,
+                6
+              ],
+              "odds": 6.1
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                6,
+                10
+              ],
+              "odds": 11.6
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=9",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "busan",
@@ -14396,6 +15364,10 @@
             5
           ],
           "horse_id": "0060852",
+          "horse_weight": 454.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 455.0,
+          "average_weight": 458.0,
           "jockey_stats_1y": {
             "starts": 678,
             "wins": 138,
@@ -14414,8 +15386,6 @@
             "quinella_rate": 0.33112582781456956,
             "place_rate": 0.48344370860927155
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3818181818,
             0.0318181818,
@@ -14546,6 +15516,10 @@
             9
           ],
           "horse_id": "0061897",
+          "horse_weight": 496.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 497.0,
+          "average_weight": 501.0,
           "jockey_stats_1y": {
             "starts": 419,
             "wins": 28,
@@ -14564,8 +15538,6 @@
             "quinella_rate": 0.1393188854489164,
             "place_rate": 0.21981424148606812
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.04375,
@@ -14696,6 +15668,10 @@
             3
           ],
           "horse_id": "0051701",
+          "horse_weight": 472.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 474.0,
+          "average_weight": 464.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 13,
@@ -14714,8 +15690,6 @@
             "quinella_rate": 0.21285140562248997,
             "place_rate": 0.28112449799196787
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5636363636,
             0.1227272727,
@@ -14846,6 +15820,10 @@
             2
           ],
           "horse_id": "0053266",
+          "horse_weight": 447.0,
+          "horse_weight_change": -8.0,
+          "previous_weight": 455.0,
+          "average_weight": 446.0,
           "jockey_stats_1y": {
             "starts": 321,
             "wins": 36,
@@ -14864,8 +15842,6 @@
             "quinella_rate": 0.2204724409448819,
             "place_rate": 0.33070866141732286
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4769230769,
             0.1038461538,
@@ -14996,6 +15972,10 @@
             10
           ],
           "horse_id": "0051975",
+          "horse_weight": 482.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 477.0,
+          "average_weight": 485.0,
           "jockey_stats_1y": {
             "starts": 451,
             "wins": 24,
@@ -15014,8 +15994,6 @@
             "quinella_rate": 0.23937360178970918,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.1038461538,
@@ -15146,6 +16124,10 @@
             8
           ],
           "horse_id": "0060822",
+          "horse_weight": 476.0,
+          "horse_weight_change": -17.0,
+          "previous_weight": 493.0,
+          "average_weight": 491.0,
           "jockey_stats_1y": {
             "starts": 435,
             "wins": 44,
@@ -15164,8 +16146,6 @@
             "quinella_rate": 0.3,
             "place_rate": 0.4222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -15296,6 +16276,10 @@
             4
           ],
           "horse_id": "0056567",
+          "horse_weight": 495.0,
+          "horse_weight_change": 17.0,
+          "previous_weight": 478.0,
+          "average_weight": 487.0,
           "jockey_stats_1y": {
             "starts": 418,
             "wins": 49,
@@ -15314,8 +16298,6 @@
             "quinella_rate": 0.16923076923076924,
             "place_rate": 0.2523076923076923
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3666666667,
             0.0583333333,
@@ -15446,6 +16428,10 @@
             2
           ],
           "horse_id": "0052947",
+          "horse_weight": 443.0,
+          "horse_weight_change": -6.0,
+          "previous_weight": 449.0,
+          "average_weight": 442.0,
           "jockey_stats_1y": {
             "starts": 554,
             "wins": 81,
@@ -15464,8 +16450,6 @@
             "quinella_rate": 0.1806020066889632,
             "place_rate": 0.28762541806020064
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4428571429,
             0.0964285714,
@@ -15596,6 +16580,10 @@
             5
           ],
           "horse_id": "0053475",
+          "horse_weight": 458.0,
+          "horse_weight_change": 3.0,
+          "previous_weight": 455.0,
+          "average_weight": 454.0,
           "jockey_stats_1y": {
             "starts": 402,
             "wins": 33,
@@ -15614,8 +16602,6 @@
             "quinella_rate": 0.24803149606299213,
             "place_rate": 0.33070866141732286
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0964285714,
@@ -15746,6 +16732,10 @@
             10
           ],
           "horse_id": "0047393",
+          "horse_weight": 487.0,
+          "horse_weight_change": -9.0,
+          "previous_weight": 496.0,
+          "average_weight": 489.0,
           "jockey_stats_1y": {
             "starts": 234,
             "wins": 7,
@@ -15764,8 +16754,6 @@
             "quinella_rate": 0.2204724409448819,
             "place_rate": 0.33070866141732286
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.22,
             0.035,
@@ -15896,6 +16884,10 @@
             9
           ],
           "horse_id": "0040903",
+          "horse_weight": 469.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 467.0,
+          "average_weight": 469.0,
           "jockey_stats_1y": {
             "starts": 259,
             "wins": 22,
@@ -15914,8 +16906,6 @@
             "quinella_rate": 0.05844155844155844,
             "place_rate": 0.1038961038961039
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.175,
             0.05625,
@@ -16020,11 +17010,98 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 17,
+        "condition": "포화",
+        "sand_cm": 8.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                7
+              ],
+              "odds": 1.6
+            },
+            {
+              "numbers": [
+                5
+              ],
+              "odds": 5.4
+            },
+            {
+              "numbers": [
+                9
+              ],
+              "odds": 3.5
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                5,
+                7
+              ],
+              "odds": 16.5
+            },
+            {
+              "numbers": [
+                7,
+                9
+              ],
+              "odds": 10.1
+            },
+            {
+              "numbers": [
+                5,
+                9
+              ],
+              "odds": 25.6
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                5,
+                7,
+                9
+              ],
+              "odds": 235.1
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261211&realRcNo=10",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "jeju",
@@ -16060,6 +17137,10 @@
             4
           ],
           "horse_id": "3107635",
+          "horse_weight": 279.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 315,
             "wins": 16,
@@ -16078,8 +17159,6 @@
             "quinella_rate": 0.13636363636363635,
             "place_rate": 0.24331550802139038
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -16206,6 +17285,10 @@
             10
           ],
           "horse_id": "3109376",
+          "horse_weight": 297.0,
+          "horse_weight_change": -7.0,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 446,
             "wins": 59,
@@ -16224,8 +17307,6 @@
             "quinella_rate": 0.1319796954314721,
             "place_rate": 0.22081218274111675
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -16353,6 +17434,10 @@
             5
           ],
           "horse_id": "3109424",
+          "horse_weight": 303.0,
+          "horse_weight_change": -15.0,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 465,
             "wins": 50,
@@ -16371,8 +17456,6 @@
             "quinella_rate": 0.07692307692307693,
             "place_rate": 0.1700404858299595
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -16500,6 +17583,10 @@
             2
           ],
           "horse_id": "3107858",
+          "horse_weight": 283.0,
+          "horse_weight_change": -9.0,
+          "previous_weight": 292.0,
+          "average_weight": 292.0,
           "jockey_stats_1y": {
             "starts": 480,
             "wins": 81,
@@ -16518,8 +17605,6 @@
             "quinella_rate": 0.34467120181405897,
             "place_rate": 0.4875283446712018
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -16650,6 +17735,10 @@
             10
           ],
           "horse_id": "3107886",
+          "horse_weight": 281.0,
+          "horse_weight_change": 3.0,
+          "previous_weight": 278.0,
+          "average_weight": 279.0,
           "jockey_stats_1y": {
             "starts": 422,
             "wins": 40,
@@ -16668,8 +17757,6 @@
             "quinella_rate": 0.14322916666666666,
             "place_rate": 0.2265625
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.04375,
@@ -16796,6 +17883,10 @@
             2
           ],
           "horse_id": "3109604",
+          "horse_weight": 277.0,
+          "horse_weight_change": -8.0,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 430,
             "wins": 110,
@@ -16814,8 +17905,6 @@
             "quinella_rate": 0.3675564681724846,
             "place_rate": 0.48254620123203285
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -16943,6 +18032,10 @@
             3
           ],
           "horse_id": "3109157",
+          "horse_weight": 282.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 499,
             "wins": 76,
@@ -16961,8 +18054,6 @@
             "quinella_rate": 0.2612359550561798,
             "place_rate": 0.3960674157303371
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -17093,6 +18184,10 @@
             2
           ],
           "horse_id": "3109420",
+          "horse_weight": 285.0,
+          "horse_weight_change": -5.0,
+          "previous_weight": 290.0,
+          "average_weight": 286.0,
           "jockey_stats_1y": {
             "starts": 500,
             "wins": 83,
@@ -17111,8 +18206,6 @@
             "quinella_rate": 0.2506265664160401,
             "place_rate": 0.37593984962406013
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.04375,
@@ -17239,6 +18332,10 @@
             5
           ],
           "horse_id": "3109457",
+          "horse_weight": 268.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 413,
             "wins": 18,
@@ -17257,8 +18354,6 @@
             "quinella_rate": 0.11607142857142858,
             "place_rate": 0.21205357142857142
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -17386,6 +18481,10 @@
             4
           ],
           "horse_id": "3108921",
+          "horse_weight": 262.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 211,
             "wins": 9,
@@ -17404,8 +18503,6 @@
             "quinella_rate": 0.26902173913043476,
             "place_rate": 0.34782608695652173
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -17510,11 +18607,97 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 13,
+        "condition": "다습",
+        "sand_cm": 5.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                6
+              ],
+              "odds": 1.4
+            },
+            {
+              "numbers": [
+                3
+              ],
+              "odds": 6.8
+            },
+            {
+              "numbers": [
+                4
+              ],
+              "odds": 3.7
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                3,
+                6
+              ],
+              "odds": 8.5
+            },
+            {
+              "numbers": [
+                4,
+                6
+              ],
+              "odds": 4.6
+            },
+            {
+              "numbers": [
+                3,
+                4
+              ],
+              "odds": 23.9
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                3,
+                4,
+                6
+              ],
+              "odds": 94.4
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261211&realRcNo=1",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "jeju",
@@ -17554,6 +18737,10 @@
             7
           ],
           "horse_id": "3107924",
+          "horse_weight": 245.0,
+          "horse_weight_change": -6.0,
+          "previous_weight": 251.0,
+          "average_weight": 245.0,
           "jockey_stats_1y": {
             "starts": 44,
             "wins": 6,
@@ -17572,8 +18759,6 @@
             "quinella_rate": 0.3675564681724846,
             "place_rate": 0.48254620123203285
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.12,
             0.035,
@@ -17704,6 +18889,10 @@
             5
           ],
           "horse_id": "3107326",
+          "horse_weight": 261.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 263.0,
+          "average_weight": 266.0,
           "jockey_stats_1y": {
             "starts": 345,
             "wins": 22,
@@ -17722,8 +18911,6 @@
             "quinella_rate": 0.24064171122994651,
             "place_rate": 0.33689839572192515
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1333333333,
             0.0388888889,
@@ -17854,6 +19041,10 @@
             10
           ],
           "horse_id": "3105496",
+          "horse_weight": 280.0,
+          "horse_weight_change": 9.0,
+          "previous_weight": 271.0,
+          "average_weight": 277.0,
           "jockey_stats_1y": {
             "starts": 465,
             "wins": 50,
@@ -17872,8 +19063,6 @@
             "quinella_rate": 0.2076923076923077,
             "place_rate": 0.3128205128205128
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -18004,6 +19193,10 @@
             9
           ],
           "horse_id": "3107322",
+          "horse_weight": 252.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 251.0,
+          "average_weight": 255.0,
           "jockey_stats_1y": {
             "starts": 315,
             "wins": 16,
@@ -18022,8 +19215,6 @@
             "quinella_rate": 0.13636363636363635,
             "place_rate": 0.24331550802139038
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.08,
             0.0233333333,
@@ -18154,6 +19345,10 @@
             3
           ],
           "horse_id": "3107584",
+          "horse_weight": 272.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 270.0,
+          "average_weight": 270.0,
           "jockey_stats_1y": {
             "starts": 42,
             "wins": 4,
@@ -18172,8 +19367,6 @@
             "quinella_rate": 0.2651072124756335,
             "place_rate": 0.3762183235867446
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.22,
             0.035,
@@ -18301,6 +19494,10 @@
             4
           ],
           "horse_id": "3108982",
+          "horse_weight": 275.0,
+          "horse_weight_change": -4.0,
+          "previous_weight": 279.0,
+          "average_weight": 279.0,
           "jockey_stats_1y": {
             "starts": 480,
             "wins": 81,
@@ -18319,8 +19516,6 @@
             "quinella_rate": 0.34467120181405897,
             "place_rate": 0.4875283446712018
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.44,
             0.07,
@@ -18450,6 +19645,10 @@
             9
           ],
           "horse_id": "3107515",
+          "horse_weight": 294.0,
+          "horse_weight_change": 8.0,
+          "previous_weight": 286.0,
+          "average_weight": 286.0,
           "jockey_stats_1y": {
             "starts": 422,
             "wins": 40,
@@ -18468,8 +19667,6 @@
             "quinella_rate": 0.1319796954314721,
             "place_rate": 0.22081218274111675
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -18600,6 +19797,10 @@
             7
           ],
           "horse_id": "3107356",
+          "horse_weight": 265.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 267.0,
+          "average_weight": 262.0,
           "jockey_stats_1y": {
             "starts": 320,
             "wins": 11,
@@ -18618,8 +19819,6 @@
             "quinella_rate": 0.10835913312693499,
             "place_rate": 0.18885448916408668
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.04375,
@@ -18750,6 +19949,10 @@
             3
           ],
           "horse_id": "3104729",
+          "horse_weight": 289.0,
+          "horse_weight_change": -4.0,
+          "previous_weight": 293.0,
+          "average_weight": 293.0,
           "jockey_stats_1y": {
             "starts": 500,
             "wins": 83,
@@ -18768,8 +19971,6 @@
             "quinella_rate": 0.2651072124756335,
             "place_rate": 0.3762183235867446
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.44,
             0.07,
@@ -18900,6 +20101,10 @@
             8
           ],
           "horse_id": "3105302",
+          "horse_weight": 226.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 224.0,
+          "average_weight": 241.0,
           "jockey_stats_1y": {
             "starts": 446,
             "wins": 59,
@@ -18918,8 +20123,6 @@
             "quinella_rate": 0.16412213740458015,
             "place_rate": 0.2748091603053435
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0583333333,
@@ -19024,11 +20227,97 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 13,
+        "condition": "다습",
+        "sand_cm": 5.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                9
+              ],
+              "odds": 1.2
+            },
+            {
+              "numbers": [
+                10
+              ],
+              "odds": 10.6
+            },
+            {
+              "numbers": [
+                8
+              ],
+              "odds": 1.9
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                9,
+                10
+              ],
+              "odds": 14.1
+            },
+            {
+              "numbers": [
+                8,
+                9
+              ],
+              "odds": 2.5
+            },
+            {
+              "numbers": [
+                8,
+                10
+              ],
+              "odds": 43.2
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                8,
+                9,
+                10
+              ],
+              "odds": 79.4
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261211&realRcNo=2",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "jeju",
@@ -19068,6 +20357,10 @@
             4
           ],
           "horse_id": "3107461",
+          "horse_weight": 286.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 287.0,
+          "average_weight": 285.0,
           "jockey_stats_1y": {
             "starts": 191,
             "wins": 8,
@@ -19086,8 +20379,6 @@
             "quinella_rate": 0.2076923076923077,
             "place_rate": 0.3128205128205128
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5166666667,
             0.1125,
@@ -19218,6 +20509,10 @@
             4
           ],
           "horse_id": "3104562",
+          "horse_weight": 283.0,
+          "horse_weight_change": -6.0,
+          "previous_weight": 289.0,
+          "average_weight": 296.0,
           "jockey_stats_1y": {
             "starts": 480,
             "wins": 81,
@@ -19236,8 +20531,6 @@
             "quinella_rate": 0.34467120181405897,
             "place_rate": 0.4875283446712018
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4571428571,
             0.1928571429,
@@ -19368,6 +20661,10 @@
             8
           ],
           "horse_id": "3107410",
+          "horse_weight": 270.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 269.0,
+          "average_weight": 278.0,
           "jockey_stats_1y": {
             "starts": 465,
             "wins": 50,
@@ -19386,8 +20683,6 @@
             "quinella_rate": 0.1319796954314721,
             "place_rate": 0.22081218274111675
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.22,
             0.135,
@@ -19518,6 +20813,10 @@
             3
           ],
           "horse_id": "3108190",
+          "horse_weight": 280.0,
+          "horse_weight_change": 0.0,
+          "previous_weight": 280.0,
+          "average_weight": 286.0,
           "jockey_stats_1y": {
             "starts": 422,
             "wins": 40,
@@ -19536,8 +20835,6 @@
             "quinella_rate": 0.26902173913043476,
             "place_rate": 0.34782608695652173
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3142857143,
             0.05,
@@ -19668,6 +20965,10 @@
             7
           ],
           "horse_id": "3104675",
+          "horse_weight": 275.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 270.0,
+          "average_weight": 271.0,
           "jockey_stats_1y": {
             "starts": 315,
             "wins": 16,
@@ -19686,8 +20987,6 @@
             "quinella_rate": 0.13636363636363635,
             "place_rate": 0.24331550802139038
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2666666667,
             0.0291666667,
@@ -19818,6 +21117,10 @@
             7
           ],
           "horse_id": "3107567",
+          "horse_weight": 284.0,
+          "horse_weight_change": -4.0,
+          "previous_weight": 288.0,
+          "average_weight": 288.0,
           "jockey_stats_1y": {
             "starts": 446,
             "wins": 59,
@@ -19836,8 +21139,6 @@
             "quinella_rate": 0.17197452229299362,
             "place_rate": 0.2898089171974522
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3230769231,
             0.0269230769,
@@ -19968,6 +21269,10 @@
             2
           ],
           "horse_id": "3108450",
+          "horse_weight": 261.0,
+          "horse_weight_change": -3.0,
+          "previous_weight": 264.0,
+          "average_weight": 263.0,
           "jockey_stats_1y": {
             "starts": 499,
             "wins": 76,
@@ -19986,8 +21291,6 @@
             "quinella_rate": 0.2612359550561798,
             "place_rate": 0.3960674157303371
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.65,
             0.29375,
@@ -20118,6 +21421,10 @@
             8
           ],
           "horse_id": "3107507",
+          "horse_weight": 263.0,
+          "horse_weight_change": 0.0,
+          "previous_weight": 263.0,
+          "average_weight": 268.0,
           "jockey_stats_1y": {
             "starts": 320,
             "wins": 11,
@@ -20136,8 +21443,6 @@
             "quinella_rate": 0.11607142857142858,
             "place_rate": 0.21205357142857142
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.28,
             0.0233333333,
@@ -20268,6 +21573,10 @@
             2
           ],
           "horse_id": "3107414",
+          "horse_weight": 278.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 273.0,
+          "average_weight": 270.0,
           "jockey_stats_1y": {
             "starts": 345,
             "wins": 22,
@@ -20286,8 +21595,6 @@
             "quinella_rate": 0.17197452229299362,
             "place_rate": 0.2898089171974522
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4666666667,
             0.0388888889,
@@ -20418,6 +21725,10 @@
             10
           ],
           "horse_id": "3102296",
+          "horse_weight": 279.0,
+          "horse_weight_change": -4.0,
+          "previous_weight": 283.0,
+          "average_weight": 281.0,
           "jockey_stats_1y": {
             "starts": 413,
             "wins": 18,
@@ -20436,8 +21747,6 @@
             "quinella_rate": 0.24064171122994651,
             "place_rate": 0.33689839572192515
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2285714286,
             0.025,
@@ -20542,11 +21851,97 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 13,
+        "condition": "다습",
+        "sand_cm": 5.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2
+              ],
+              "odds": 1.4
+            },
+            {
+              "numbers": [
+                6
+              ],
+              "odds": 1.8
+            },
+            {
+              "numbers": [
+                1
+              ],
+              "odds": 1.6
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                6
+              ],
+              "odds": 4.2
+            },
+            {
+              "numbers": [
+                1,
+                2
+              ],
+              "odds": 3.1
+            },
+            {
+              "numbers": [
+                1,
+                6
+              ],
+              "odds": 4.9
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                1,
+                2,
+                6
+              ],
+              "odds": 12.9
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261211&realRcNo=3",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "jeju",
@@ -20554,9 +21949,9 @@
       "date": "20261211",
       "race_no": 4,
       "distance": 1110,
-      "start_time": "14:10",
+      "start_time": "14:13",
       "grade": "제5등급",
-      "title": "제5등급 · 1110M · 14:10",
+      "title": "제5등급 · 1110M · 14:13",
       "horses": [
         {
           "number": 1,
@@ -20586,6 +21981,10 @@
             6
           ],
           "horse_id": "3018801",
+          "horse_weight": 280.0,
+          "horse_weight_change": 13.0,
+          "previous_weight": 267.0,
+          "average_weight": 281.0,
           "jockey_stats_1y": {
             "starts": 345,
             "wins": 22,
@@ -20604,8 +22003,6 @@
             "quinella_rate": 0.07692307692307693,
             "place_rate": 0.1700404858299595
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1882352941,
             0.0794117647,
@@ -20736,6 +22133,10 @@
             10
           ],
           "horse_id": "3107586",
+          "horse_weight": 292.0,
+          "horse_weight_change": -14.0,
+          "previous_weight": 306.0,
+          "average_weight": 303.0,
           "jockey_stats_1y": {
             "starts": 168,
             "wins": 10,
@@ -20754,8 +22155,6 @@
             "quinella_rate": 0.16412213740458015,
             "place_rate": 0.2748091603053435
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -20886,6 +22285,10 @@
             3
           ],
           "horse_id": "3109220",
+          "horse_weight": 305.0,
+          "horse_weight_change": -4.0,
+          "previous_weight": 309.0,
+          "average_weight": 307.0,
           "jockey_stats_1y": {
             "starts": 499,
             "wins": 76,
@@ -20904,8 +22307,6 @@
             "quinella_rate": 0.2612359550561798,
             "place_rate": 0.3960674157303371
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.6,
             0.3357142857,
@@ -21036,6 +22437,10 @@
             9
           ],
           "horse_id": "3104260",
+          "horse_weight": 284.0,
+          "horse_weight_change": 11.0,
+          "previous_weight": 273.0,
+          "average_weight": 274.0,
           "jockey_stats_1y": {
             "starts": 315,
             "wins": 16,
@@ -21054,8 +22459,6 @@
             "quinella_rate": 0.13636363636363635,
             "place_rate": 0.24331550802139038
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.0857142857,
             0.025,
@@ -21186,6 +22589,10 @@
             2
           ],
           "horse_id": "3107846",
+          "horse_weight": 241.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 243.0,
+          "average_weight": 247.0,
           "jockey_stats_1y": {
             "starts": 422,
             "wins": 40,
@@ -21204,8 +22611,6 @@
             "quinella_rate": 0.2506265664160401,
             "place_rate": 0.37593984962406013
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.0318181818,
@@ -21336,6 +22741,10 @@
             10
           ],
           "horse_id": "3105245",
+          "horse_weight": 274.0,
+          "horse_weight_change": 10.0,
+          "previous_weight": 264.0,
+          "average_weight": 278.0,
           "jockey_stats_1y": {
             "starts": 137,
             "wins": 9,
@@ -21354,8 +22763,6 @@
             "quinella_rate": 0.16981132075471697,
             "place_rate": 0.2610062893081761
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.15,
             0.04375,
@@ -21486,6 +22893,10 @@
             7
           ],
           "horse_id": "3107456",
+          "horse_weight": 272.0,
+          "horse_weight_change": -1.0,
+          "previous_weight": 273.0,
+          "average_weight": 279.0,
           "jockey_stats_1y": {
             "starts": 320,
             "wins": 11,
@@ -21504,8 +22915,6 @@
             "quinella_rate": 0.11607142857142858,
             "place_rate": 0.21205357142857142
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2625,
             0.021875,
@@ -21636,6 +23045,10 @@
             10
           ],
           "horse_id": "3105299",
+          "horse_weight": 241.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 239.0,
+          "average_weight": 242.0,
           "jockey_stats_1y": {
             "starts": 44,
             "wins": 6,
@@ -21654,8 +23067,6 @@
             "quinella_rate": 0.14322916666666666,
             "place_rate": 0.2265625
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.16875,
@@ -21786,6 +23197,10 @@
             7
           ],
           "horse_id": "3101890",
+          "horse_weight": 266.0,
+          "horse_weight_change": -3.0,
+          "previous_weight": 269.0,
+          "average_weight": 263.0,
           "jockey_stats_1y": {
             "starts": 211,
             "wins": 9,
@@ -21804,8 +23219,6 @@
             "quinella_rate": 0.10835913312693499,
             "place_rate": 0.18885448916408668
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1454545455,
             0.0159090909,
@@ -21936,6 +23349,10 @@
             5
           ],
           "horse_id": "3107483",
+          "horse_weight": 254.0,
+          "horse_weight_change": -14.0,
+          "previous_weight": 268.0,
+          "average_weight": 269.0,
           "jockey_stats_1y": {
             "starts": 430,
             "wins": 110,
@@ -21954,8 +23371,6 @@
             "quinella_rate": 0.3675564681724846,
             "place_rate": 0.48254620123203285
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.32,
             0.135,
@@ -22060,11 +23475,97 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 13,
+        "condition": "다습",
+        "sand_cm": 5.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2
+              ],
+              "odds": 3.5
+            },
+            {
+              "numbers": [
+                8
+              ],
+              "odds": 1.7
+            },
+            {
+              "numbers": [
+                7
+              ],
+              "odds": 5.1
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                8
+              ],
+              "odds": 12.2
+            },
+            {
+              "numbers": [
+                2,
+                7
+              ],
+              "odds": 30.9
+            },
+            {
+              "numbers": [
+                7,
+                8
+              ],
+              "odds": 14.9
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                7,
+                8
+              ],
+              "odds": 175.0
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261211&realRcNo=4",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "jeju",
@@ -22104,6 +23605,10 @@
             2
           ],
           "horse_id": "3107299",
+          "horse_weight": 280.0,
+          "horse_weight_change": 7.0,
+          "previous_weight": 273.0,
+          "average_weight": 280.0,
           "jockey_stats_1y": {
             "starts": 137,
             "wins": 9,
@@ -22122,8 +23627,6 @@
             "quinella_rate": 0.16981132075471697,
             "place_rate": 0.2610062893081761
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.46,
             0.0675,
@@ -22254,6 +23757,10 @@
             2
           ],
           "horse_id": "3103388",
+          "horse_weight": 284.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 286.0,
+          "average_weight": 283.0,
           "jockey_stats_1y": {
             "starts": 345,
             "wins": 22,
@@ -22272,8 +23779,6 @@
             "quinella_rate": 0.17197452229299362,
             "place_rate": 0.2898089171974522
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3230769231,
             0.0269230769,
@@ -22404,6 +23909,10 @@
             4
           ],
           "horse_id": "3018576",
+          "horse_weight": 278.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 280.0,
+          "average_weight": 266.0,
           "jockey_stats_1y": {
             "starts": 413,
             "wins": 18,
@@ -22422,8 +23931,6 @@
             "quinella_rate": 0.24064171122994651,
             "place_rate": 0.33689839572192515
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2461538462,
             0.1038461538,
@@ -22554,6 +24061,10 @@
             7
           ],
           "horse_id": "3108459",
+          "horse_weight": 252.0,
+          "horse_weight_change": 4.0,
+          "previous_weight": 248.0,
+          "average_weight": 246.0,
           "jockey_stats_1y": {
             "starts": 168,
             "wins": 10,
@@ -22572,8 +24083,6 @@
             "quinella_rate": 0.10835913312693499,
             "place_rate": 0.18885448916408668
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.16875,
@@ -22704,6 +24213,10 @@
             1
           ],
           "horse_id": "3104789",
+          "horse_weight": 285.0,
+          "horse_weight_change": 0.0,
+          "previous_weight": 285.0,
+          "average_weight": 281.0,
           "jockey_stats_1y": {
             "starts": 465,
             "wins": 50,
@@ -22722,8 +24235,6 @@
             "quinella_rate": 0.1319796954314721,
             "place_rate": 0.22081218274111675
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.45,
             0.146875,
@@ -22854,6 +24365,10 @@
             1
           ],
           "horse_id": "3103742",
+          "horse_weight": 299.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 294.0,
+          "average_weight": 300.0,
           "jockey_stats_1y": {
             "starts": 480,
             "wins": 81,
@@ -22872,8 +24387,6 @@
             "quinella_rate": 0.34467120181405897,
             "place_rate": 0.4875283446712018
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.42,
             0.235,
@@ -23004,6 +24517,10 @@
             4
           ],
           "horse_id": "3102267",
+          "horse_weight": 249.0,
+          "horse_weight_change": -7.0,
+          "previous_weight": 256.0,
+          "average_weight": 261.0,
           "jockey_stats_1y": {
             "starts": 500,
             "wins": 83,
@@ -23022,8 +24539,6 @@
             "quinella_rate": 0.14322916666666666,
             "place_rate": 0.2265625
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2444444444,
             0.0388888889,
@@ -23154,6 +24669,10 @@
             5
           ],
           "horse_id": "3104156",
+          "horse_weight": 275.0,
+          "horse_weight_change": 3.0,
+          "previous_weight": 272.0,
+          "average_weight": 268.0,
           "jockey_stats_1y": {
             "starts": 191,
             "wins": 8,
@@ -23172,8 +24691,6 @@
             "quinella_rate": 0.2076923076923077,
             "place_rate": 0.3128205128205128
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.48,
             0.09,
@@ -23304,6 +24821,10 @@
             2
           ],
           "horse_id": "3108460",
+          "horse_weight": 270.0,
+          "horse_weight_change": -3.0,
+          "previous_weight": 273.0,
+          "average_weight": 272.0,
           "jockey_stats_1y": {
             "starts": 430,
             "wins": 110,
@@ -23322,8 +24843,6 @@
             "quinella_rate": 0.3675564681724846,
             "place_rate": 0.48254620123203285
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3818181818,
             0.2136363636,
@@ -23454,6 +24973,10 @@
             10
           ],
           "horse_id": "3018038",
+          "horse_weight": 256.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 255.0,
+          "average_weight": 263.0,
           "jockey_stats_1y": {
             "starts": 446,
             "wins": 59,
@@ -23472,8 +24995,6 @@
             "quinella_rate": 0.17197452229299362,
             "place_rate": 0.2898089171974522
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.2136363636,
@@ -23578,11 +25099,97 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 13,
+        "condition": "다습",
+        "sand_cm": 5.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                9
+              ],
+              "odds": 2.0
+            },
+            {
+              "numbers": [
+                7
+              ],
+              "odds": 2.5
+            },
+            {
+              "numbers": [
+                8
+              ],
+              "odds": 2.5
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                7,
+                9
+              ],
+              "odds": 8.8
+            },
+            {
+              "numbers": [
+                8,
+                9
+              ],
+              "odds": 11.7
+            },
+            {
+              "numbers": [
+                7,
+                8
+              ],
+              "odds": 16.0
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                7,
+                8,
+                9
+              ],
+              "odds": 62.4
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261211&realRcNo=5",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "jeju",
@@ -23622,6 +25229,10 @@
             5
           ],
           "horse_id": "3105488",
+          "horse_weight": 300.0,
+          "horse_weight_change": 7.0,
+          "previous_weight": 293.0,
+          "average_weight": 294.0,
           "jockey_stats_1y": {
             "starts": 345,
             "wins": 22,
@@ -23640,8 +25251,6 @@
             "quinella_rate": 0.17197452229299362,
             "place_rate": 0.2898089171974522
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4555555556,
             0.075,
@@ -23772,6 +25381,10 @@
             1
           ],
           "horse_id": "3102615",
+          "horse_weight": 292.0,
+          "horse_weight_change": 3.0,
+          "previous_weight": 289.0,
+          "average_weight": 292.0,
           "jockey_stats_1y": {
             "starts": 480,
             "wins": 81,
@@ -23790,8 +25403,6 @@
             "quinella_rate": 0.34467120181405897,
             "place_rate": 0.4875283446712018
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5777777778,
             0.15,
@@ -23922,6 +25533,10 @@
             2
           ],
           "horse_id": "3107542",
+          "horse_weight": 281.0,
+          "horse_weight_change": -6.0,
+          "previous_weight": 287.0,
+          "average_weight": 290.0,
           "jockey_stats_1y": {
             "starts": 499,
             "wins": 76,
@@ -23940,8 +25555,6 @@
             "quinella_rate": 0.2612359550561798,
             "place_rate": 0.3960674157303371
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5125,
             0.084375,
@@ -24072,6 +25685,10 @@
             3
           ],
           "horse_id": "3102688",
+          "horse_weight": 296.0,
+          "horse_weight_change": 6.0,
+          "previous_weight": 290.0,
+          "average_weight": 297.0,
           "jockey_stats_1y": {
             "starts": 430,
             "wins": 110,
@@ -24090,8 +25707,6 @@
             "quinella_rate": 0.3675564681724846,
             "place_rate": 0.48254620123203285
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5636363636,
             0.1227272727,
@@ -24222,6 +25837,10 @@
             6
           ],
           "horse_id": "3104750",
+          "horse_weight": 276.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 278.0,
+          "average_weight": 280.0,
           "jockey_stats_1y": {
             "starts": 413,
             "wins": 18,
@@ -24240,8 +25859,6 @@
             "quinella_rate": 0.24064171122994651,
             "place_rate": 0.33689839572192515
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.025,
@@ -24372,6 +25989,10 @@
             9
           ],
           "horse_id": "3103962",
+          "horse_weight": 289.0,
+          "horse_weight_change": 6.0,
+          "previous_weight": 283.0,
+          "average_weight": 289.0,
           "jockey_stats_1y": {
             "starts": 465,
             "wins": 50,
@@ -24390,8 +26011,6 @@
             "quinella_rate": 0.3675564681724846,
             "place_rate": 0.48254620123203285
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.6,
             0.1125,
@@ -24522,6 +26141,10 @@
             5
           ],
           "horse_id": "3107369",
+          "horse_weight": 256.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 254.0,
+          "average_weight": 275.0,
           "jockey_stats_1y": {
             "starts": 211,
             "wins": 9,
@@ -24540,8 +26163,6 @@
             "quinella_rate": 0.26902173913043476,
             "place_rate": 0.34782608695652173
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5466666667,
             0.3566666667,
@@ -24672,6 +26293,10 @@
             7
           ],
           "horse_id": "3104284",
+          "horse_weight": 260.0,
+          "horse_weight_change": -3.0,
+          "previous_weight": 263.0,
+          "average_weight": 266.0,
           "jockey_stats_1y": {
             "starts": 500,
             "wins": 83,
@@ -24690,8 +26315,6 @@
             "quinella_rate": 0.2506265664160401,
             "place_rate": 0.37593984962406013
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.32,
             0.235,
@@ -24822,6 +26445,10 @@
             8
           ],
           "horse_id": "3104309",
+          "horse_weight": 273.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 275.0,
+          "average_weight": 267.0,
           "jockey_stats_1y": {
             "starts": 191,
             "wins": 8,
@@ -24840,8 +26467,6 @@
             "quinella_rate": 0.26902173913043476,
             "place_rate": 0.34782608695652173
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3714285714,
             0.1678571429,
@@ -24972,6 +26597,10 @@
             8
           ],
           "horse_id": "3107607",
+          "horse_weight": 292.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 291.0,
+          "average_weight": 290.0,
           "jockey_stats_1y": {
             "starts": 446,
             "wins": 59,
@@ -24990,8 +26619,6 @@
             "quinella_rate": 0.13636363636363635,
             "place_rate": 0.24331550802139038
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.1227272727,
@@ -25096,11 +26723,97 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 13,
+        "condition": "다습",
+        "sand_cm": 5.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                6
+              ],
+              "odds": 2.6
+            },
+            {
+              "numbers": [
+                2
+              ],
+              "odds": 2.2
+            },
+            {
+              "numbers": [
+                3
+              ],
+              "odds": 1.8
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                6
+              ],
+              "odds": 11.3
+            },
+            {
+              "numbers": [
+                3,
+                6
+              ],
+              "odds": 8.3
+            },
+            {
+              "numbers": [
+                2,
+                3
+              ],
+              "odds": 5.6
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                2,
+                3,
+                6
+              ],
+              "odds": 51.6
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261211&realRcNo=6",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "jeju",
@@ -25140,6 +26853,10 @@
             7
           ],
           "horse_id": "3018901",
+          "horse_weight": 289.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 288.0,
+          "average_weight": 292.0,
           "jockey_stats_1y": {
             "starts": 413,
             "wins": 18,
@@ -25158,8 +26875,6 @@
             "quinella_rate": 0.1925601750547046,
             "place_rate": 0.28227571115973743
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2952380952,
             0.0166666667,
@@ -25290,6 +27005,10 @@
             2
           ],
           "horse_id": "3018658",
+          "horse_weight": 288.0,
+          "horse_weight_change": 5.0,
+          "previous_weight": 283.0,
+          "average_weight": 294.0,
           "jockey_stats_1y": {
             "starts": 320,
             "wins": 11,
@@ -25308,8 +27027,6 @@
             "quinella_rate": 0.2076923076923077,
             "place_rate": 0.3128205128205128
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3714285714,
             0.1678571429,
@@ -25440,6 +27157,10 @@
             3
           ],
           "horse_id": "3101520",
+          "horse_weight": 276.0,
+          "horse_weight_change": 0.0,
+          "previous_weight": 276.0,
+          "average_weight": 276.0,
           "jockey_stats_1y": {
             "starts": 430,
             "wins": 110,
@@ -25458,8 +27179,6 @@
             "quinella_rate": 0.3675564681724846,
             "place_rate": 0.48254620123203285
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5777777778,
             0.15,
@@ -25590,6 +27309,10 @@
             1
           ],
           "horse_id": "3108125",
+          "horse_weight": 261.0,
+          "horse_weight_change": -9.0,
+          "previous_weight": 270.0,
+          "average_weight": 273.0,
           "jockey_stats_1y": {
             "starts": 422,
             "wins": 40,
@@ -25608,8 +27331,6 @@
             "quinella_rate": 0.2506265664160401,
             "place_rate": 0.37593984962406013
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.62,
             0.535,
@@ -25740,6 +27461,10 @@
             5
           ],
           "horse_id": "3104172",
+          "horse_weight": 262.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 260.0,
+          "average_weight": 263.0,
           "jockey_stats_1y": {
             "starts": 211,
             "wins": 9,
@@ -25758,8 +27483,6 @@
             "quinella_rate": 0.26902173913043476,
             "place_rate": 0.34782608695652173
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1833333333,
             0.0291666667,
@@ -25890,6 +27613,10 @@
             1
           ],
           "horse_id": "3107543",
+          "horse_weight": 289.0,
+          "horse_weight_change": -2.0,
+          "previous_weight": 291.0,
+          "average_weight": 295.0,
           "jockey_stats_1y": {
             "starts": 44,
             "wins": 6,
@@ -25908,8 +27635,6 @@
             "quinella_rate": 0.11607142857142858,
             "place_rate": 0.21205357142857142
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4666666667,
             0.2611111111,
@@ -26040,6 +27765,10 @@
             3
           ],
           "horse_id": "3103929",
+          "horse_weight": 244.0,
+          "horse_weight_change": -4.0,
+          "previous_weight": 248.0,
+          "average_weight": 258.0,
           "jockey_stats_1y": {
             "starts": 500,
             "wins": 83,
@@ -26058,8 +27787,6 @@
             "quinella_rate": 0.2506265664160401,
             "place_rate": 0.37593984962406013
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3058823529,
             0.0205882353,
@@ -26190,6 +27917,10 @@
             2
           ],
           "horse_id": "3104170",
+          "horse_weight": 281.0,
+          "horse_weight_change": 2.0,
+          "previous_weight": 279.0,
+          "average_weight": 280.0,
           "jockey_stats_1y": {
             "starts": 117,
             "wins": 6,
@@ -26208,8 +27939,6 @@
             "quinella_rate": 0.26902173913043476,
             "place_rate": 0.34782608695652173
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3565217391,
             0.1456521739,
@@ -26340,6 +28069,10 @@
             3
           ],
           "horse_id": "3019081",
+          "horse_weight": 305.0,
+          "horse_weight_change": 1.0,
+          "previous_weight": 304.0,
+          "average_weight": 308.0,
           "jockey_stats_1y": {
             "starts": 499,
             "wins": 76,
@@ -26358,8 +28091,6 @@
             "quinella_rate": 0.1925601750547046,
             "place_rate": 0.28227571115973743
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.0318181818,
@@ -26464,11 +28195,96 @@
         }
       ],
       "source": "KRA public race page",
-      "track": null,
+      "track": {
+        "date": "20261211",
+        "observed_at": "2026-12-11T09:00:00+09:00",
+        "moisture_pct": 13,
+        "condition": "다습",
+        "sand_cm": 5.0
+      },
       "feature_version": "6.0-conditions",
       "history_through": "20261206",
       "feature_version_v7": "7.0-race-pace",
-      "history_through_v7": "20261206"
+      "history_through_v7": "20261206",
+      "official_result": {
+        "status": "confirmed",
+        "starters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "place": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                4
+              ],
+              "odds": 1.2
+            },
+            {
+              "numbers": [
+                6
+              ],
+              "odds": 1.9
+            },
+            {
+              "numbers": [
+                5
+              ],
+              "odds": 2.8
+            }
+          ]
+        },
+        "pair": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                4,
+                6
+              ],
+              "odds": 2.8
+            },
+            {
+              "numbers": [
+                4,
+                5
+              ],
+              "odds": 3.7
+            },
+            {
+              "numbers": [
+                5,
+                6
+              ],
+              "odds": 8.5
+            }
+          ]
+        },
+        "trio": {
+          "status": "confirmed",
+          "payouts": [
+            {
+              "numbers": [
+                4,
+                5,
+                6
+              ],
+              "odds": 15.3
+            }
+          ]
+        },
+        "version": 3,
+        "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261211&realRcNo=7",
+        "checked_at": "2026-12-11T22:48:02+09:00"
+      }
     },
     {
       "venue": "jeju",
@@ -39460,7 +41276,7 @@
           "training_count": 13,
           "interval_weeks": 2,
           "gear": "계란형큰",
-          "note": "",
+          "note": "말취소",
           "starts_1y": 17,
           "wins_1y": 0,
           "seconds_1y": 1,
@@ -81005,9 +82821,9 @@
       "20261212",
       "20261213"
     ],
-    "collection_from": "20261208",
-    "collection_through": "20261217",
-    "browse_from": "20251210",
+    "collection_from": "20261209",
+    "collection_through": "20261218",
+    "browse_from": "20251211",
     "history": {
       "status": "ready",
       "through": "20261206",
@@ -81015,7 +82831,7 @@
       "excluded": 0
     },
     "results": {
-      "confirmed": 2439,
+      "confirmed": 2456,
       "pending": 0,
       "errors": 0
     },
