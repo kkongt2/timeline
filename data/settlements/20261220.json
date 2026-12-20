@@ -76,13 +76,87 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261220&realRcNo=1",
-    "checked_at": "2026-12-20T12:45:28+09:00"
+    "checked_at": "2026-12-20T18:46:07+09:00"
   },
   "20261220:busan:2": {
-    "status": "pending",
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            6
+          ],
+          "odds": 1.2
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "odds": 1.7
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "odds": 6.1
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            4,
+            6
+          ],
+          "odds": 1.9
+        },
+        {
+          "numbers": [
+            6,
+            10
+          ],
+          "odds": 7.2
+        },
+        {
+          "numbers": [
+            4,
+            10
+          ],
+          "odds": 17.4
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            4,
+            6,
+            10
+          ],
+          "odds": 26
+        }
+      ]
+    },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261220&realRcNo=2",
-    "checked_at": "2026-12-20T12:45:28+09:00"
+    "checked_at": "2026-12-20T18:46:07+09:00"
   },
   "20261220:seoul:1": {
     "status": "confirmed",
@@ -163,7 +237,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=1",
-    "checked_at": "2026-12-20T12:45:28+09:00"
+    "checked_at": "2026-12-20T18:46:07+09:00"
   },
   "20261220:seoul:2": {
     "status": "confirmed",
@@ -244,7 +318,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=2",
-    "checked_at": "2026-12-20T12:45:28+09:00"
+    "checked_at": "2026-12-20T18:46:07+09:00"
   },
   "20261220:seoul:3": {
     "status": "confirmed",
@@ -325,6 +399,970 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=3",
-    "checked_at": "2026-12-20T12:45:28+09:00"
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:busan:3": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            4
+          ],
+          "odds": 1.2
+        },
+        {
+          "numbers": [
+            9
+          ],
+          "odds": 2.7
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "odds": 3.8
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            4,
+            9
+          ],
+          "odds": 3.2
+        },
+        {
+          "numbers": [
+            4,
+            6
+          ],
+          "odds": 5.6
+        },
+        {
+          "numbers": [
+            6,
+            9
+          ],
+          "odds": 14.6
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            4,
+            6,
+            9
+          ],
+          "odds": 45.2
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261220&realRcNo=3",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:seoul:4": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            9
+          ],
+          "odds": 6.6
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "odds": 4.8
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "odds": 2
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            3,
+            9
+          ],
+          "odds": 28.2
+        },
+        {
+          "numbers": [
+            6,
+            9
+          ],
+          "odds": 20.5
+        },
+        {
+          "numbers": [
+            3,
+            6
+          ],
+          "odds": 20.2
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            3,
+            6,
+            9
+          ],
+          "odds": 405.3
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=4",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:seoul:5": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            11
+          ],
+          "odds": 2.1
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "odds": 2.4
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "odds": 3.1
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            7,
+            11
+          ],
+          "odds": 7.6
+        },
+        {
+          "numbers": [
+            10,
+            11
+          ],
+          "odds": 9.3
+        },
+        {
+          "numbers": [
+            7,
+            10
+          ],
+          "odds": 10.2
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            7,
+            10,
+            11
+          ],
+          "odds": 34.4
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=5",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:busan:4": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            11
+          ],
+          "odds": 1.3
+        },
+        {
+          "numbers": [
+            1
+          ],
+          "odds": 1.7
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "odds": 3.6
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            1,
+            11
+          ],
+          "odds": 2.3
+        },
+        {
+          "numbers": [
+            10,
+            11
+          ],
+          "odds": 4.1
+        },
+        {
+          "numbers": [
+            1,
+            10
+          ],
+          "odds": 8.3
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            1,
+            10,
+            11
+          ],
+          "odds": 13.5
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261220&realRcNo=4",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:busan:5": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            2
+          ],
+          "odds": 1.7
+        },
+        {
+          "numbers": [
+            1
+          ],
+          "odds": 1.7
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "odds": 2.3
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            1,
+            2
+          ],
+          "odds": 3.1
+        },
+        {
+          "numbers": [
+            2,
+            6
+          ],
+          "odds": 5.5
+        },
+        {
+          "numbers": [
+            1,
+            6
+          ],
+          "odds": 4.9
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            1,
+            2,
+            6
+          ],
+          "odds": 12.7
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261220&realRcNo=5",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:busan:6": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            9
+          ],
+          "odds": 1.7
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "odds": 1.6
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "odds": 5
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            6,
+            9
+          ],
+          "odds": 3.3
+        },
+        {
+          "numbers": [
+            8,
+            9
+          ],
+          "odds": 16.5
+        },
+        {
+          "numbers": [
+            6,
+            8
+          ],
+          "odds": 16.6
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            6,
+            8,
+            9
+          ],
+          "odds": 66.6
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261220&realRcNo=6",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:busan:7": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            8
+          ],
+          "odds": 1.2
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "odds": 1.9
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "odds": 1.9
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            8,
+            10
+          ],
+          "odds": 2.5
+        },
+        {
+          "numbers": [
+            6,
+            8
+          ],
+          "odds": 2.5
+        },
+        {
+          "numbers": [
+            6,
+            10
+          ],
+          "odds": 4.7
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            6,
+            8,
+            10
+          ],
+          "odds": 7
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261220&realRcNo=7",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:seoul:6": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            2
+          ],
+          "odds": 2
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "odds": 2.3
+        },
+        {
+          "numbers": [
+            1
+          ],
+          "odds": 2.8
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            2,
+            10
+          ],
+          "odds": 6.9
+        },
+        {
+          "numbers": [
+            1,
+            2
+          ],
+          "odds": 6.5
+        },
+        {
+          "numbers": [
+            1,
+            10
+          ],
+          "odds": 12
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            1,
+            2,
+            10
+          ],
+          "odds": 55.1
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=6",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:seoul:7": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            9
+          ],
+          "odds": 1.5
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "odds": 1.3
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "odds": 2.3
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            7,
+            9
+          ],
+          "odds": 2.5
+        },
+        {
+          "numbers": [
+            9,
+            10
+          ],
+          "odds": 5.5
+        },
+        {
+          "numbers": [
+            7,
+            10
+          ],
+          "odds": 4.5
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            7,
+            9,
+            10
+          ],
+          "odds": 11.7
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=7",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:seoul:8": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            5
+          ],
+          "odds": 1.7
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "odds": 1.6
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "odds": 2.6
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            5,
+            10
+          ],
+          "odds": 3.3
+        },
+        {
+          "numbers": [
+            5,
+            8
+          ],
+          "odds": 8.3
+        },
+        {
+          "numbers": [
+            8,
+            10
+          ],
+          "odds": 6.6
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            5,
+            8,
+            10
+          ],
+          "odds": 28.2
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=8",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:seoul:9": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            9
+          ],
+          "odds": 1
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "odds": 1.9
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "odds": 1.3
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            7,
+            9
+          ],
+          "odds": 2.2
+        },
+        {
+          "numbers": [
+            6,
+            9
+          ],
+          "odds": 1.5
+        },
+        {
+          "numbers": [
+            6,
+            7
+          ],
+          "odds": 4.1
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            6,
+            7,
+            9
+          ],
+          "odds": 5.1
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=9",
+    "checked_at": "2026-12-20T18:46:07+09:00"
+  },
+  "20261220:seoul:10": {
+    "status": "confirmed",
+    "starters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11
+    ],
+    "place": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            9
+          ],
+          "odds": 2.3
+        },
+        {
+          "numbers": [
+            5
+          ],
+          "odds": 3.8
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "odds": 2.2
+        }
+      ]
+    },
+    "pair": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            5,
+            9
+          ],
+          "odds": 24.1
+        },
+        {
+          "numbers": [
+            3,
+            9
+          ],
+          "odds": 8.6
+        },
+        {
+          "numbers": [
+            3,
+            5
+          ],
+          "odds": 17
+        }
+      ]
+    },
+    "trio": {
+      "status": "confirmed",
+      "payouts": [
+        {
+          "numbers": [
+            3,
+            5,
+            9
+          ],
+          "odds": 184.5
+        }
+      ]
+    },
+    "version": 3,
+    "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=1&realRcDate=20261220&realRcNo=10",
+    "checked_at": "2026-12-20T18:46:07+09:00"
   }
 }
