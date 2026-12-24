@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:14:32+09:00",
+  "updated_at": "2026-12-25T03:54:39+09:00",
   "races": [
     {
       "venue": "busan",
@@ -36,6 +36,10 @@
             9
           ],
           "horse_id": "0056128",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 470.0,
+          "average_weight": 470.0,
           "jockey_stats_1y": {
             "starts": 239,
             "wins": 6,
@@ -54,8 +58,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -184,6 +186,10 @@
             2
           ],
           "horse_id": "0055816",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 473.0,
+          "average_weight": 471.0,
           "jockey_stats_1y": {
             "starts": 711,
             "wins": 145,
@@ -202,8 +208,6 @@
             "quinella_rate": 0.23076923076923078,
             "place_rate": 0.3108974358974359
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3666666667,
             0.0583333333,
@@ -330,6 +334,10 @@
             7
           ],
           "horse_id": "0056330",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 156,
             "wins": 5,
@@ -348,8 +356,6 @@
             "quinella_rate": 0.16705336426914152,
             "place_rate": 0.2296983758700696
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -476,6 +482,10 @@
             3
           ],
           "horse_id": "0055529",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 204,
             "wins": 5,
@@ -494,8 +504,6 @@
             "quinella_rate": 0.1036036036036036,
             "place_rate": 0.15765765765765766
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -625,6 +633,10 @@
             9
           ],
           "horse_id": "0055533",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 441.0,
+          "average_weight": 441.0,
           "jockey_stats_1y": {
             "starts": 129,
             "wins": 2,
@@ -643,8 +655,6 @@
             "quinella_rate": 0.1171875,
             "place_rate": 0.203125
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0583333333,
@@ -771,6 +781,10 @@
             9
           ],
           "horse_id": "0060771",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 143,
             "wins": 9,
@@ -789,8 +803,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -917,6 +929,10 @@
             5
           ],
           "horse_id": "0055810",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 393,
             "wins": 48,
@@ -935,8 +951,6 @@
             "quinella_rate": 0.20580474934036938,
             "place_rate": 0.3245382585751979
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -1064,6 +1078,10 @@
             9
           ],
           "horse_id": "0056960",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 467.0,
+          "average_weight": 467.0,
           "jockey_stats_1y": {
             "starts": 332,
             "wins": 9,
@@ -1082,8 +1100,6 @@
             "quinella_rate": 0.13513513513513514,
             "place_rate": 0.2222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -1210,6 +1226,10 @@
             8
           ],
           "horse_id": "0056629",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 444,
             "wins": 24,
@@ -1228,8 +1248,6 @@
             "quinella_rate": 0.16705336426914152,
             "place_rate": 0.2296983758700696
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -1356,6 +1374,10 @@
             8
           ],
           "horse_id": "0056185",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": null,
           "trainer_stats_1y": {
             "starts": 222,
@@ -1366,8 +1388,6 @@
             "quinella_rate": 0.1036036036036036,
             "place_rate": 0.15765765765765766
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -1496,6 +1516,10 @@
             7
           ],
           "horse_id": "0055721",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 465.0,
+          "average_weight": 463.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 9,
@@ -1514,8 +1538,6 @@
             "quinella_rate": 0.25572519083969464,
             "place_rate": 0.33969465648854963
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0583333333,
@@ -1660,6 +1682,10 @@
             3
           ],
           "horse_id": "0056113",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 426,
             "wins": 51,
@@ -1678,8 +1704,6 @@
             "quinella_rate": 0.15261958997722094,
             "place_rate": 0.2255125284738041
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -1807,6 +1831,10 @@
             6
           ],
           "horse_id": "0055782",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 353,
             "wins": 76,
@@ -1825,8 +1853,6 @@
             "quinella_rate": 0.25572519083969464,
             "place_rate": 0.33969465648854963
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -1953,6 +1979,10 @@
             4
           ],
           "horse_id": "0055690",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 444,
             "wins": 24,
@@ -1971,8 +2001,6 @@
             "quinella_rate": 0.20614035087719298,
             "place_rate": 0.2850877192982456
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -2101,6 +2129,10 @@
             10
           ],
           "horse_id": "0056361",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 432.0,
+          "average_weight": 432.0,
           "jockey_stats_1y": {
             "starts": 204,
             "wins": 5,
@@ -2119,8 +2151,6 @@
             "quinella_rate": 0.11372549019607843,
             "place_rate": 0.21568627450980393
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -2250,6 +2280,10 @@
             10
           ],
           "horse_id": "0056700",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 464.0,
+          "average_weight": 464.0,
           "jockey_stats_1y": null,
           "trainer_stats_1y": {
             "starts": 471,
@@ -2260,8 +2294,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -2389,6 +2421,10 @@
             8
           ],
           "horse_id": "0055834",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 460.0,
+          "average_weight": 460.0,
           "jockey_stats_1y": {
             "starts": 311,
             "wins": 27,
@@ -2407,8 +2443,6 @@
             "quinella_rate": 0.1645021645021645,
             "place_rate": 0.22510822510822512
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -2536,6 +2570,10 @@
             10
           ],
           "horse_id": "0053830",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 142,
             "wins": 3,
@@ -2554,8 +2592,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -2684,6 +2720,10 @@
             7
           ],
           "horse_id": "0055288",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 436.0,
+          "average_weight": 435.0,
           "jockey_stats_1y": {
             "starts": 436,
             "wins": 48,
@@ -2702,8 +2742,6 @@
             "quinella_rate": 0.17757009345794392,
             "place_rate": 0.2554517133956386
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0583333333,
@@ -2830,6 +2868,10 @@
             3
           ],
           "horse_id": "0056359",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 12,
@@ -2848,8 +2890,6 @@
             "quinella_rate": 0.11372549019607843,
             "place_rate": 0.21568627450980393
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -2976,6 +3016,10 @@
             6
           ],
           "horse_id": "0056461",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 239,
             "wins": 6,
@@ -2994,8 +3038,6 @@
             "quinella_rate": 0.17701863354037267,
             "place_rate": 0.2732919254658385
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -3122,6 +3164,10 @@
             7
           ],
           "horse_id": "0056685",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 393,
             "wins": 48,
@@ -3140,8 +3186,6 @@
             "quinella_rate": 0.20161290322580644,
             "place_rate": 0.2701612903225806
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -3289,6 +3333,10 @@
             7
           ],
           "horse_id": "0056760",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 483.0,
+          "average_weight": 482.0,
           "jockey_stats_1y": {
             "starts": 436,
             "wins": 48,
@@ -3307,8 +3355,6 @@
             "quinella_rate": 0.1509433962264151,
             "place_rate": 0.22641509433962265
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -3435,6 +3481,10 @@
             10
           ],
           "horse_id": "0057440",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 12,
@@ -3453,8 +3503,6 @@
             "quinella_rate": 0.20717131474103587,
             "place_rate": 0.3187250996015936
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -3585,6 +3633,10 @@
             6
           ],
           "horse_id": "0056501",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 416.0,
+          "average_weight": 419.0,
           "jockey_stats_1y": {
             "starts": 129,
             "wins": 2,
@@ -3603,8 +3655,6 @@
             "quinella_rate": 0.2108626198083067,
             "place_rate": 0.30670926517571884
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.15,
             0.04375,
@@ -3733,6 +3783,10 @@
             7
           ],
           "horse_id": "0056844",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 475.0,
+          "average_weight": 478.0,
           "jockey_stats_1y": {
             "starts": 426,
             "wins": 51,
@@ -3751,8 +3805,6 @@
             "quinella_rate": 0.18892508143322476,
             "place_rate": 0.2899022801302932
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3666666667,
             0.0583333333,
@@ -3881,6 +3933,10 @@
             6
           ],
           "horse_id": "0057206",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 481.0,
+          "average_weight": 479.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 9,
@@ -3899,8 +3955,6 @@
             "quinella_rate": 0.23423423423423423,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0583333333,
@@ -4031,6 +4085,10 @@
             10
           ],
           "horse_id": "0053892",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 414.0,
+          "average_weight": 418.0,
           "jockey_stats_1y": {
             "starts": 239,
             "wins": 6,
@@ -4049,8 +4107,6 @@
             "quinella_rate": 0.20161290322580644,
             "place_rate": 0.2701612903225806
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1333333333,
             0.0388888889,
@@ -4181,6 +4237,10 @@
             3
           ],
           "horse_id": "0056202",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 455.0,
+          "average_weight": 460.0,
           "jockey_stats_1y": {
             "starts": 311,
             "wins": 27,
@@ -4199,8 +4259,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -4331,6 +4389,10 @@
             7
           ],
           "horse_id": "0054194",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 475.0,
+          "average_weight": 478.0,
           "jockey_stats_1y": {
             "starts": 332,
             "wins": 9,
@@ -4349,8 +4411,6 @@
             "quinella_rate": 0.28,
             "place_rate": 0.39
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -4481,6 +4541,10 @@
             6
           ],
           "horse_id": "0052812",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 451.0,
+          "average_weight": 454.0,
           "jockey_stats_1y": {
             "starts": 711,
             "wins": 145,
@@ -4499,8 +4563,6 @@
             "quinella_rate": 0.24822695035460993,
             "place_rate": 0.36524822695035464
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.04375,
@@ -4631,6 +4693,10 @@
             10
           ],
           "horse_id": "0055528",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 465.0,
+          "average_weight": 471.0,
           "jockey_stats_1y": {
             "starts": 204,
             "wins": 5,
@@ -4649,8 +4715,6 @@
             "quinella_rate": 0.15261958997722094,
             "place_rate": 0.2255125284738041
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.15,
             0.04375,
@@ -4778,6 +4842,10 @@
             8
           ],
           "horse_id": "0055813",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 353,
             "wins": 76,
@@ -4796,8 +4864,6 @@
             "quinella_rate": 0.25572519083969464,
             "place_rate": 0.33969465648854963
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -4946,6 +5012,10 @@
             10
           ],
           "horse_id": "0056976",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 482.0,
+          "average_weight": 479.0,
           "jockey_stats_1y": {
             "starts": 711,
             "wins": 145,
@@ -4964,8 +5034,6 @@
             "quinella_rate": 0.17701863354037267,
             "place_rate": 0.2732919254658385
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.04375,
@@ -5096,6 +5164,10 @@
             5
           ],
           "horse_id": "0053806",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 451.0,
+          "average_weight": 442.0,
           "jockey_stats_1y": {
             "starts": 143,
             "wins": 9,
@@ -5114,8 +5186,6 @@
             "quinella_rate": 0.20580474934036938,
             "place_rate": 0.3245382585751979
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.12,
             0.035,
@@ -5245,6 +5315,10 @@
             3
           ],
           "horse_id": "0055425",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 471.0,
+          "average_weight": 469.0,
           "jockey_stats_1y": {
             "starts": 436,
             "wins": 48,
@@ -5263,8 +5337,6 @@
             "quinella_rate": 0.19375,
             "place_rate": 0.325
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4571428571,
             0.05,
@@ -5395,6 +5467,10 @@
             7
           ],
           "horse_id": "0054004",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 479.0,
+          "average_weight": 472.0,
           "jockey_stats_1y": {
             "starts": 364,
             "wins": 15,
@@ -5413,8 +5489,6 @@
             "quinella_rate": 0.16705336426914152,
             "place_rate": 0.2296983758700696
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0318181818,
@@ -5545,6 +5619,10 @@
             10
           ],
           "horse_id": "0057782",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 455.0,
+          "average_weight": 457.0,
           "jockey_stats_1y": {
             "starts": 332,
             "wins": 9,
@@ -5563,8 +5641,6 @@
             "quinella_rate": 0.24822695035460993,
             "place_rate": 0.36524822695035464
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1333333333,
             0.0388888889,
@@ -5694,6 +5770,10 @@
             4
           ],
           "horse_id": "0061001",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 500.0,
+          "average_weight": 500.0,
           "jockey_stats_1y": {
             "starts": 353,
             "wins": 76,
@@ -5712,8 +5792,6 @@
             "quinella_rate": 0.3311897106109325,
             "place_rate": 0.4758842443729904
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4571428571,
             0.05,
@@ -5844,6 +5922,10 @@
             6
           ],
           "horse_id": "0051504",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 499.0,
+          "average_weight": 503.0,
           "jockey_stats_1y": {
             "starts": 68,
             "wins": 4,
@@ -5862,8 +5944,6 @@
             "quinella_rate": 0.2108626198083067,
             "place_rate": 0.30670926517571884
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0318181818,
@@ -5993,6 +6073,10 @@
             4
           ],
           "horse_id": "0056205",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 461.0,
+          "average_weight": 459.0,
           "jockey_stats_1y": {
             "starts": 426,
             "wins": 51,
@@ -6011,8 +6095,6 @@
             "quinella_rate": 0.20161290322580644,
             "place_rate": 0.2701612903225806
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3142857143,
             0.05,
@@ -6143,6 +6225,10 @@
             8
           ],
           "horse_id": "0057080",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 478.0,
+          "average_weight": 473.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 9,
@@ -6161,8 +6247,6 @@
             "quinella_rate": 0.13513513513513514,
             "place_rate": 0.2222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.021875,
@@ -6293,6 +6377,10 @@
             7
           ],
           "horse_id": "0055197",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 455.0,
+          "average_weight": 462.0,
           "jockey_stats_1y": {
             "starts": 399,
             "wins": 32,
@@ -6311,8 +6399,6 @@
             "quinella_rate": 0.2468354430379747,
             "place_rate": 0.34810126582278483
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2444444444,
             0.0388888889,
@@ -6443,6 +6529,10 @@
             2
           ],
           "horse_id": "0053549",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 481.0,
+          "average_weight": 472.0,
           "jockey_stats_1y": {
             "starts": 444,
             "wins": 24,
@@ -6461,8 +6551,6 @@
             "quinella_rate": 0.17757009345794392,
             "place_rate": 0.2554517133956386
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1333333333,
             0.0388888889,
@@ -6611,6 +6699,10 @@
             7
           ],
           "horse_id": "0046906",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 472.0,
+          "average_weight": 441.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 12,
@@ -6629,8 +6721,6 @@
             "quinella_rate": 0.20717131474103587,
             "place_rate": 0.3187250996015936
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.075,
             0.021875,
@@ -6761,6 +6851,10 @@
             3
           ],
           "horse_id": "0052076",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 494.0,
+          "average_weight": 495.0,
           "jockey_stats_1y": {
             "starts": 142,
             "wins": 3,
@@ -6779,8 +6873,6 @@
             "quinella_rate": 0.19375,
             "place_rate": 0.325
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3875,
             0.021875,
@@ -6911,6 +7003,10 @@
             4
           ],
           "horse_id": "0050250",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 477.0,
+          "average_weight": 472.0,
           "jockey_stats_1y": null,
           "trainer_stats_1y": {
             "starts": 212,
@@ -6921,8 +7017,6 @@
             "quinella_rate": 0.1509433962264151,
             "place_rate": 0.22641509433962265
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.12,
             0.035,
@@ -7053,6 +7147,10 @@
             1
           ],
           "horse_id": "0051942",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 497.0,
+          "average_weight": 483.0,
           "jockey_stats_1y": {
             "starts": 444,
             "wins": 24,
@@ -7071,8 +7169,6 @@
             "quinella_rate": 0.17701863354037267,
             "place_rate": 0.2732919254658385
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.16875,
@@ -7201,6 +7297,10 @@
             5
           ],
           "horse_id": "0055704",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 468.0,
+          "average_weight": 465.0,
           "jockey_stats_1y": {
             "starts": 436,
             "wins": 48,
@@ -7219,8 +7319,6 @@
             "quinella_rate": 0.20614035087719298,
             "place_rate": 0.2850877192982456
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5333333333,
             0.0583333333,
@@ -7351,6 +7449,10 @@
             2
           ],
           "horse_id": "0053860",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 462.0,
+          "average_weight": 456.0,
           "jockey_stats_1y": {
             "starts": 364,
             "wins": 15,
@@ -7369,8 +7471,6 @@
             "quinella_rate": 0.1509433962264151,
             "place_rate": 0.22641509433962265
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.04375,
@@ -7501,6 +7601,10 @@
             8
           ],
           "horse_id": "0042912",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 496.0,
+          "average_weight": 499.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 9,
@@ -7519,8 +7623,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1230769231,
             0.0134615385,
@@ -7650,6 +7752,10 @@
             6
           ],
           "horse_id": "0055983",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 470.0,
+          "average_weight": 473.0,
           "jockey_stats_1y": {
             "starts": 204,
             "wins": 5,
@@ -7668,8 +7774,6 @@
             "quinella_rate": 0.15261958997722094,
             "place_rate": 0.2255125284738041
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4571428571,
             0.05,
@@ -7800,6 +7904,10 @@
             11
           ],
           "horse_id": "0053028",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 494.0,
+          "average_weight": 490.0,
           "jockey_stats_1y": {
             "starts": 143,
             "wins": 9,
@@ -7818,8 +7926,6 @@
             "quinella_rate": 0.2108626198083067,
             "place_rate": 0.30670926517571884
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.6,
             0.05,
@@ -7948,6 +8054,10 @@
             4
           ],
           "horse_id": "0055341",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 480.0,
+          "average_weight": 481.0,
           "jockey_stats_1y": {
             "starts": 711,
             "wins": 145,
@@ -7966,8 +8076,6 @@
             "quinella_rate": 0.20717131474103587,
             "place_rate": 0.3187250996015936
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5333333333,
             0.225,
@@ -8098,6 +8206,10 @@
             1
           ],
           "horse_id": "0053220",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 498.0,
+          "average_weight": 492.0,
           "jockey_stats_1y": {
             "starts": 399,
             "wins": 32,
@@ -8116,8 +8228,6 @@
             "quinella_rate": 0.19375,
             "place_rate": 0.325
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3818181818,
             0.1227272727,
@@ -8266,6 +8376,10 @@
             6
           ],
           "horse_id": "0045757",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 448.0,
+          "average_weight": 454.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 12,
@@ -8284,8 +8398,6 @@
             "quinella_rate": 0.20717131474103587,
             "place_rate": 0.3187250996015936
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1826086957,
             0.0152173913,
@@ -8416,6 +8528,10 @@
             3
           ],
           "horse_id": "0052418",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 447.0,
+          "average_weight": 445.0,
           "jockey_stats_1y": {
             "starts": 239,
             "wins": 6,
@@ -8434,8 +8550,6 @@
             "quinella_rate": 0.11372549019607843,
             "place_rate": 0.21568627450980393
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4428571429,
             0.025,
@@ -8564,6 +8678,10 @@
             3
           ],
           "horse_id": "0060772",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 447.0,
+          "average_weight": 447.0,
           "jockey_stats_1y": {
             "starts": 393,
             "wins": 48,
@@ -8582,8 +8700,6 @@
             "quinella_rate": 0.08333333333333333,
             "place_rate": 0.19444444444444445
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5333333333,
             0.0583333333,
@@ -8714,6 +8830,10 @@
             6
           ],
           "horse_id": "0051911",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 456.0,
+          "average_weight": 458.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 9,
@@ -8732,8 +8852,6 @@
             "quinella_rate": 0.20614035087719298,
             "place_rate": 0.2850877192982456
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3714285714,
             0.0964285714,
@@ -8864,6 +8982,10 @@
             7
           ],
           "horse_id": "0045997",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 440.0,
+          "average_weight": 457.0,
           "jockey_stats_1y": null,
           "trainer_stats_1y": {
             "starts": 471,
@@ -8874,8 +8996,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1391304348,
             0.0152173913,
@@ -9006,6 +9126,10 @@
             2
           ],
           "horse_id": "0053546",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 433.0,
+          "average_weight": 437.0,
           "jockey_stats_1y": {
             "starts": 444,
             "wins": 24,
@@ -9024,8 +9148,6 @@
             "quinella_rate": 0.17757009345794392,
             "place_rate": 0.2554517133956386
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2285714286,
             0.025,
@@ -9156,6 +9278,10 @@
             9
           ],
           "horse_id": "0051626",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 440.0,
+          "average_weight": 439.0,
           "jockey_stats_1y": {
             "starts": 364,
             "wins": 15,
@@ -9174,8 +9300,6 @@
             "quinella_rate": 0.09523809523809523,
             "place_rate": 0.19047619047619047
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2333333333,
             0.0194444444,
@@ -9306,6 +9430,10 @@
             8
           ],
           "horse_id": "0055220",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 461.0,
+          "average_weight": 467.0,
           "jockey_stats_1y": {
             "starts": 711,
             "wins": 145,
@@ -9324,8 +9452,6 @@
             "quinella_rate": 0.23076923076923078,
             "place_rate": 0.3108974358974359
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.16875,
@@ -9456,6 +9582,10 @@
             7
           ],
           "horse_id": "0051894",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 454.0,
+          "average_weight": 442.0,
           "jockey_stats_1y": {
             "starts": 143,
             "wins": 9,
@@ -9474,8 +9604,6 @@
             "quinella_rate": 0.2108626198083067,
             "place_rate": 0.30670926517571884
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3142857143,
             0.05,
@@ -9606,6 +9734,10 @@
             10
           ],
           "horse_id": "0051500",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 484.0,
+          "average_weight": 486.0,
           "jockey_stats_1y": {
             "starts": 204,
             "wins": 5,
@@ -9624,8 +9756,6 @@
             "quinella_rate": 0.1036036036036036,
             "place_rate": 0.15765765765765766
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1571428571,
             0.025,
@@ -9756,6 +9886,10 @@
             1
           ],
           "horse_id": "0053854",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 473.0,
+          "average_weight": 476.0,
           "jockey_stats_1y": {
             "starts": 436,
             "wins": 48,
@@ -9774,8 +9908,6 @@
             "quinella_rate": 0.28,
             "place_rate": 0.39
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.65,
             0.04375,
@@ -9924,6 +10056,10 @@
             3
           ],
           "horse_id": "0052497",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 468.0,
+          "average_weight": 472.0,
           "jockey_stats_1y": {
             "starts": 311,
             "wins": 27,
@@ -9942,8 +10078,6 @@
             "quinella_rate": 0.17701863354037267,
             "place_rate": 0.2732919254658385
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.52,
             0.135,
@@ -10074,6 +10208,10 @@
             1
           ],
           "horse_id": "0054202",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 524.0,
+          "average_weight": 516.0,
           "jockey_stats_1y": {
             "starts": 353,
             "wins": 76,
@@ -10092,8 +10230,6 @@
             "quinella_rate": 0.3311897106109325,
             "place_rate": 0.4758842443729904
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.65,
             0.54375,
@@ -10224,6 +10360,10 @@
             1
           ],
           "horse_id": "0051632",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 505.0,
+          "average_weight": 490.0,
           "jockey_stats_1y": {
             "starts": 364,
             "wins": 15,
@@ -10242,8 +10382,6 @@
             "quinella_rate": 0.1509433962264151,
             "place_rate": 0.22641509433962265
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3058823529,
             0.1382352941,
@@ -10374,6 +10512,10 @@
             2
           ],
           "horse_id": "0051082",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 497.0,
+          "average_weight": 496.0,
           "jockey_stats_1y": {
             "starts": 426,
             "wins": 51,
@@ -10392,8 +10534,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5857142857,
             0.1678571429,
@@ -10524,6 +10664,10 @@
             4
           ],
           "horse_id": "0047497",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 482.0,
+          "average_weight": 477.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 12,
@@ -10542,8 +10686,6 @@
             "quinella_rate": 0.11372549019607843,
             "place_rate": 0.21568627450980393
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1466666667,
             0.0233333333,
@@ -10674,6 +10816,10 @@
             1
           ],
           "horse_id": "0051827",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 496.0,
+          "average_weight": 490.0,
           "jockey_stats_1y": {
             "starts": 156,
             "wins": 5,
@@ -10692,8 +10838,6 @@
             "quinella_rate": 0.19375,
             "place_rate": 0.325
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.35,
             0.2791666667,
@@ -10824,6 +10968,10 @@
             3
           ],
           "horse_id": "0050659",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 516.0,
+          "average_weight": 503.0,
           "jockey_stats_1y": {
             "starts": 711,
             "wins": 145,
@@ -10842,8 +10990,6 @@
             "quinella_rate": 0.2468354430379747,
             "place_rate": 0.34810126582278483
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5857142857,
             0.1678571429,
@@ -10974,6 +11120,10 @@
             7
           ],
           "horse_id": "0057382",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 498.0,
+          "average_weight": 488.0,
           "jockey_stats_1y": {
             "starts": 393,
             "wins": 48,
@@ -10992,8 +11142,6 @@
             "quinella_rate": 0.20580474934036938,
             "place_rate": 0.3245382585751979
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3875,
             0.146875,
@@ -11124,6 +11272,10 @@
             5
           ],
           "horse_id": "0046831",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 497.0,
+          "average_weight": 498.0,
           "jockey_stats_1y": {
             "starts": 68,
             "wins": 4,
@@ -11142,8 +11294,6 @@
             "quinella_rate": 0.3311897106109325,
             "place_rate": 0.4758842443729904
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1777777778,
             0.075,
@@ -11274,6 +11424,10 @@
             1
           ],
           "horse_id": "0047194",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 491.0,
+          "average_weight": 474.0,
           "jockey_stats_1y": {
             "starts": 143,
             "wins": 9,
@@ -11292,8 +11446,6 @@
             "quinella_rate": 0.20580474934036938,
             "place_rate": 0.3245382585751979
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.1678571429,
@@ -11424,6 +11576,10 @@
             8
           ],
           "horse_id": "0047058",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 465.0,
+          "average_weight": 464.0,
           "jockey_stats_1y": {
             "starts": 436,
             "wins": 48,
@@ -11442,8 +11598,6 @@
             "quinella_rate": 0.17757009345794392,
             "place_rate": 0.2554517133956386
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2666666667,
             0.1125,
@@ -11592,6 +11746,10 @@
             8
           ],
           "horse_id": "0054101",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 470.0,
+          "average_weight": 470.0,
           "jockey_stats_1y": {
             "starts": 436,
             "wins": 48,
@@ -11610,8 +11768,6 @@
             "quinella_rate": 0.19375,
             "place_rate": 0.325
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0964285714,
@@ -11742,6 +11898,10 @@
             2
           ],
           "horse_id": "0052500",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 449.0,
+          "average_weight": 436.0,
           "jockey_stats_1y": {
             "starts": 332,
             "wins": 9,
@@ -11760,8 +11920,6 @@
             "quinella_rate": 0.1509433962264151,
             "place_rate": 0.22641509433962265
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2285714286,
             0.025,
@@ -11892,6 +12050,10 @@
             6
           ],
           "horse_id": "0055365",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 513.0,
+          "average_weight": 511.0,
           "jockey_stats_1y": {
             "starts": 711,
             "wins": 145,
@@ -11910,8 +12072,6 @@
             "quinella_rate": 0.23423423423423423,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.42,
             0.135,
@@ -12042,6 +12202,10 @@
             9
           ],
           "horse_id": "0045420",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 485.0,
+          "average_weight": 469.0,
           "jockey_stats_1y": null,
           "trainer_stats_1y": {
             "starts": 222,
@@ -12052,8 +12216,6 @@
             "quinella_rate": 0.1036036036036036,
             "place_rate": 0.15765765765765766
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1777777778,
             0.0194444444,
@@ -12184,6 +12346,10 @@
             2
           ],
           "horse_id": "0053704",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 450.0,
+          "average_weight": 448.0,
           "jockey_stats_1y": {
             "starts": 393,
             "wins": 48,
@@ -12202,8 +12368,6 @@
             "quinella_rate": 0.20161290322580644,
             "place_rate": 0.2701612903225806
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2625,
             0.084375,
@@ -12334,6 +12498,10 @@
             7
           ],
           "horse_id": "0052974",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 511.0,
+          "average_weight": 514.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 9,
@@ -12352,8 +12520,6 @@
             "quinella_rate": 0.16705336426914152,
             "place_rate": 0.2296983758700696
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.1227272727,
@@ -12484,6 +12650,10 @@
             3
           ],
           "horse_id": "0055979",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 473.0,
+          "average_weight": 463.0,
           "jockey_stats_1y": {
             "starts": 399,
             "wins": 32,
@@ -12502,8 +12672,6 @@
             "quinella_rate": 0.2108626198083067,
             "place_rate": 0.30670926517571884
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.525,
             0.29375,
@@ -12634,6 +12802,10 @@
             3
           ],
           "horse_id": "0056196",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 506.0,
+          "average_weight": 498.0,
           "jockey_stats_1y": {
             "starts": 364,
             "wins": 15,
@@ -12652,8 +12824,6 @@
             "quinella_rate": 0.13513513513513514,
             "place_rate": 0.2222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3555555556,
             0.0388888889,
@@ -12784,6 +12954,10 @@
             8
           ],
           "horse_id": "0051765",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 461.0,
+          "average_weight": 466.0,
           "jockey_stats_1y": {
             "starts": 204,
             "wins": 5,
@@ -12802,8 +12976,6 @@
             "quinella_rate": 0.1509433962264151,
             "place_rate": 0.22641509433962265
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2666666667,
             0.0291666667,
@@ -12934,6 +13106,10 @@
             1
           ],
           "horse_id": "0053554",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 483.0,
+          "average_weight": 475.0,
           "jockey_stats_1y": {
             "starts": 311,
             "wins": 27,
@@ -12952,8 +13128,6 @@
             "quinella_rate": 0.17701863354037267,
             "place_rate": 0.2732919254658385
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.35,
             0.1125,
@@ -13084,6 +13258,10 @@
             9
           ],
           "horse_id": "0047362",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 520.0,
+          "average_weight": 515.0,
           "jockey_stats_1y": {
             "starts": 156,
             "wins": 5,
@@ -13102,8 +13280,6 @@
             "quinella_rate": 0.16705336426914152,
             "place_rate": 0.2296983758700696
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.0857142857,
             0.025,
@@ -13252,6 +13428,10 @@
             11
           ],
           "horse_id": "0051248",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 478.0,
+          "average_weight": 471.0,
           "jockey_stats_1y": {
             "starts": 142,
             "wins": 3,
@@ -13270,8 +13450,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.0631578947,
             0.0184210526,
@@ -13402,6 +13580,10 @@
             1
           ],
           "horse_id": "0051345",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 485.0,
+          "average_weight": 475.0,
           "jockey_stats_1y": {
             "starts": 426,
             "wins": 51,
@@ -13420,8 +13602,6 @@
             "quinella_rate": 0.17757009345794392,
             "place_rate": 0.2554517133956386
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.325,
             0.146875,
@@ -13552,6 +13732,10 @@
             2
           ],
           "horse_id": "0053145",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 492.0,
+          "average_weight": 490.0,
           "jockey_stats_1y": {
             "starts": 436,
             "wins": 48,
@@ -13570,8 +13754,6 @@
             "quinella_rate": 0.25572519083969464,
             "place_rate": 0.33969465648854963
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3230769231,
             0.1038461538,
@@ -13702,6 +13884,10 @@
             8
           ],
           "horse_id": "0052145",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 502.0,
+          "average_weight": 502.0,
           "jockey_stats_1y": {
             "starts": 332,
             "wins": 9,
@@ -13720,8 +13906,6 @@
             "quinella_rate": 0.28,
             "place_rate": 0.39
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3230769231,
             0.0269230769,
@@ -13852,6 +14036,10 @@
             7
           ],
           "horse_id": "0046933",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 504.0,
+          "average_weight": 495.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 9,
@@ -13870,8 +14058,6 @@
             "quinella_rate": 0.2108626198083067,
             "place_rate": 0.30670926517571884
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0166666667,
@@ -14002,6 +14188,10 @@
             5
           ],
           "horse_id": "0051489",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 448.0,
+          "average_weight": 449.0,
           "jockey_stats_1y": {
             "starts": 444,
             "wins": 24,
@@ -14020,8 +14210,6 @@
             "quinella_rate": 0.1171875,
             "place_rate": 0.203125
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1692307692,
             0.1038461538,
@@ -14152,6 +14340,10 @@
             10
           ],
           "horse_id": "0053840",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 452.0,
+          "average_weight": 463.0,
           "jockey_stats_1y": {
             "starts": 711,
             "wins": 145,
@@ -14170,8 +14362,6 @@
             "quinella_rate": 0.20717131474103587,
             "place_rate": 0.3187250996015936
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5636363636,
             0.3045454545,
@@ -14302,6 +14492,10 @@
             1
           ],
           "horse_id": "0054221",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 482.0,
+          "average_weight": 471.0,
           "jockey_stats_1y": {
             "starts": 143,
             "wins": 9,
@@ -14320,8 +14514,6 @@
             "quinella_rate": 0.1036036036036036,
             "place_rate": 0.15765765765765766
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3818181818,
             0.2136363636,
@@ -14452,6 +14644,10 @@
             5
           ],
           "horse_id": "0053583",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 460.0,
+          "average_weight": 467.0,
           "jockey_stats_1y": {
             "starts": 393,
             "wins": 48,
@@ -14470,8 +14666,6 @@
             "quinella_rate": 0.20614035087719298,
             "place_rate": 0.2850877192982456
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5777777778,
             0.2611111111,
@@ -14602,6 +14796,10 @@
             3
           ],
           "horse_id": "0052036",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 473.0,
+          "average_weight": 468.0,
           "jockey_stats_1y": {
             "starts": 156,
             "wins": 5,
@@ -14620,8 +14818,6 @@
             "quinella_rate": 0.19375,
             "place_rate": 0.325
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.1038461538,
@@ -14752,6 +14948,10 @@
             9
           ],
           "horse_id": "0046126",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 461.0,
+          "average_weight": 462.0,
           "jockey_stats_1y": {
             "starts": 239,
             "wins": 6,
@@ -14770,8 +14970,6 @@
             "quinella_rate": 0.06157112526539278,
             "place_rate": 0.10828025477707007
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1523809524,
             0.0642857143,
@@ -14920,6 +15118,10 @@
             7
           ],
           "horse_id": "0061895",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 489.0,
+          "average_weight": 496.0,
           "jockey_stats_1y": {
             "starts": 263,
             "wins": 9,
@@ -14938,8 +15140,6 @@
             "quinella_rate": 0.13513513513513514,
             "place_rate": 0.2222222222222222
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3142857143,
             0.05,
@@ -15070,6 +15270,10 @@
             4
           ],
           "horse_id": "0054181",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 469.0,
+          "average_weight": 461.0,
           "jockey_stats_1y": {
             "starts": 426,
             "wins": 51,
@@ -15088,8 +15292,6 @@
             "quinella_rate": 0.17757009345794392,
             "place_rate": 0.2554517133956386
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4769230769,
             0.1038461538,
@@ -15219,6 +15421,10 @@
             3
           ],
           "horse_id": "0060859",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 503.0,
+          "average_weight": 505.0,
           "jockey_stats_1y": {
             "starts": 393,
             "wins": 48,
@@ -15237,8 +15443,6 @@
             "quinella_rate": 0.23076923076923078,
             "place_rate": 0.3108974358974359
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0583333333,
@@ -15369,6 +15573,10 @@
             1
           ],
           "horse_id": "0051701",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 472.0,
+          "average_weight": 464.0,
           "jockey_stats_1y": {
             "starts": 330,
             "wins": 12,
@@ -15387,8 +15595,6 @@
             "quinella_rate": 0.20161290322580644,
             "place_rate": 0.2701612903225806
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5166666667,
             0.1125,
@@ -15518,6 +15724,10 @@
             5
           ],
           "horse_id": "0062076",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 506.0,
+          "average_weight": 503.0,
           "jockey_stats_1y": {
             "starts": 353,
             "wins": 76,
@@ -15536,8 +15746,6 @@
             "quinella_rate": 0.23423423423423423,
             "place_rate": 0.3333333333333333
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4571428571,
             0.1928571429,
@@ -15668,6 +15876,10 @@
             2
           ],
           "horse_id": "0047495",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 450.0,
+          "average_weight": 445.0,
           "jockey_stats_1y": {
             "starts": 129,
             "wins": 2,
@@ -15686,8 +15898,6 @@
             "quinella_rate": 0.20614035087719298,
             "place_rate": 0.2850877192982456
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4769230769,
             0.0269230769,
@@ -15818,6 +16028,10 @@
             4
           ],
           "horse_id": "0053009",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 454.0,
+          "average_weight": 461.0,
           "jockey_stats_1y": {
             "starts": 444,
             "wins": 24,
@@ -15836,8 +16050,6 @@
             "quinella_rate": 0.16705336426914152,
             "place_rate": 0.2296983758700696
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4428571429,
             0.1678571429,
@@ -15968,6 +16180,10 @@
             1
           ],
           "horse_id": "0053495",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 469.0,
+          "average_weight": 470.0,
           "jockey_stats_1y": {
             "starts": 332,
             "wins": 9,
@@ -15986,8 +16202,6 @@
             "quinella_rate": 0.18892508143322476,
             "place_rate": 0.2899022801302932
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.1807692308,
@@ -16118,6 +16332,10 @@
             2
           ],
           "horse_id": "0057305",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 465.0,
+          "average_weight": 476.0,
           "jockey_stats_1y": {
             "starts": 311,
             "wins": 27,
@@ -16136,8 +16354,6 @@
             "quinella_rate": 0.17701863354037267,
             "place_rate": 0.2732919254658385
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -16268,6 +16484,10 @@
             7
           ],
           "horse_id": "0047187",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 472.0,
+          "average_weight": 473.0,
           "jockey_stats_1y": {
             "starts": 399,
             "wins": 32,
@@ -16286,8 +16506,6 @@
             "quinella_rate": 0.19375,
             "place_rate": 0.325
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2666666667,
             0.0291666667,
@@ -16418,6 +16636,10 @@
             2
           ],
           "horse_id": "0057762",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 498.0,
+          "average_weight": 501.0,
           "jockey_stats_1y": {
             "starts": 711,
             "wins": 145,
@@ -16436,8 +16658,6 @@
             "quinella_rate": 0.20580474934036938,
             "place_rate": 0.3245382585751979
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.48,
             0.09,
@@ -16584,6 +16804,10 @@
             3
           ],
           "horse_id": "3108193",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 195,
             "wins": 8,
@@ -16602,8 +16826,6 @@
             "quinella_rate": 0.1059190031152648,
             "place_rate": 0.19003115264797507
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -16732,6 +16954,10 @@
             4
           ],
           "horse_id": "3108921",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 262.0,
+          "average_weight": 262.0,
           "jockey_stats_1y": {
             "starts": 120,
             "wins": 6,
@@ -16750,8 +16976,6 @@
             "quinella_rate": 0.2707774798927614,
             "place_rate": 0.3512064343163539
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -16878,6 +17102,10 @@
             3
           ],
           "horse_id": "3108951",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 57,
             "wins": 7,
@@ -16896,8 +17124,6 @@
             "quinella_rate": 0.16025641025641027,
             "place_rate": 0.25
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -17024,6 +17250,10 @@
             3
           ],
           "horse_id": "3109323",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 316,
             "wins": 18,
@@ -17042,8 +17272,6 @@
             "quinella_rate": 0.136,
             "place_rate": 0.23733333333333334
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -17172,6 +17400,10 @@
             3
           ],
           "horse_id": "3109157",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 282.0,
+          "average_weight": 282.0,
           "jockey_stats_1y": {
             "starts": 468,
             "wins": 52,
@@ -17190,8 +17422,6 @@
             "quinella_rate": 0.2569832402234637,
             "place_rate": 0.39664804469273746
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -17321,6 +17551,10 @@
             4
           ],
           "horse_id": "3107335",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 275.0,
+          "average_weight": 274.0,
           "jockey_stats_1y": {
             "starts": 501,
             "wins": 80,
@@ -17339,8 +17573,6 @@
             "quinella_rate": 0.2359249329758713,
             "place_rate": 0.3324396782841823
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -17467,6 +17699,10 @@
             8
           ],
           "horse_id": "3109015",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 351,
             "wins": 22,
@@ -17485,8 +17721,6 @@
             "quinella_rate": 0.2605210420841683,
             "place_rate": 0.37675350701402804
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -17616,6 +17850,10 @@
             10
           ],
           "horse_id": "3109443",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 326,
             "wins": 12,
@@ -17634,8 +17872,6 @@
             "quinella_rate": 0.12331838565022421,
             "place_rate": 0.2242152466367713
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -17766,6 +18002,10 @@
             6
           ],
           "horse_id": "3107852",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 292.0,
+          "average_weight": 292.0,
           "jockey_stats_1y": {
             "starts": 463,
             "wins": 58,
@@ -17784,8 +18024,6 @@
             "quinella_rate": 0.19469026548672566,
             "place_rate": 0.27876106194690264
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.24,
             0.07,
@@ -17912,6 +18150,10 @@
             4
           ],
           "horse_id": "3108979",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": null,
+          "average_weight": null,
           "jockey_stats_1y": {
             "starts": 447,
             "wins": 59,
@@ -17930,8 +18172,6 @@
             "quinella_rate": 0.13333333333333333,
             "place_rate": 0.2282051282051282
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3,
             0.0875,
@@ -18080,6 +18320,10 @@
             1
           ],
           "horse_id": "3107454",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 271.0,
+          "average_weight": 275.0,
           "jockey_stats_1y": {
             "starts": 479,
             "wins": 80,
@@ -18098,8 +18342,6 @@
             "quinella_rate": 0.3488888888888889,
             "place_rate": 0.4888888888888889
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3555555556,
             0.15,
@@ -18230,6 +18472,10 @@
             3
           ],
           "horse_id": "3107456",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 272.0,
+          "average_weight": 278.0,
           "jockey_stats_1y": {
             "starts": 326,
             "wins": 12,
@@ -18248,8 +18494,6 @@
             "quinella_rate": 0.12331838565022421,
             "place_rate": 0.2242152466367713
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3058823529,
             0.0205882353,
@@ -18380,6 +18624,10 @@
             7
           ],
           "horse_id": "3108190",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 280.0,
+          "average_weight": 285.0,
           "jockey_stats_1y": {
             "starts": 421,
             "wins": 41,
@@ -18398,8 +18646,6 @@
             "quinella_rate": 0.2707774798927614,
             "place_rate": 0.3512064343163539
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.04375,
@@ -18530,6 +18776,10 @@
             4
           ],
           "horse_id": "3107319",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 284.0,
+          "average_weight": 290.0,
           "jockey_stats_1y": {
             "starts": 447,
             "wins": 59,
@@ -18548,8 +18798,6 @@
             "quinella_rate": 0.16287878787878787,
             "place_rate": 0.2765151515151515
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.45,
             0.021875,
@@ -18680,6 +18928,10 @@
             1
           ],
           "horse_id": "3107853",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 281.0,
+          "average_weight": 267.0,
           "jockey_stats_1y": {
             "starts": 501,
             "wins": 80,
@@ -18698,8 +18950,6 @@
             "quinella_rate": 0.175,
             "place_rate": 0.290625
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3466666667,
             0.1566666667,
@@ -18830,6 +19080,10 @@
             1
           ],
           "horse_id": "3107382",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 272.0,
+          "average_weight": 263.0,
           "jockey_stats_1y": {
             "starts": 463,
             "wins": 58,
@@ -18848,8 +19102,6 @@
             "quinella_rate": 0.19469026548672566,
             "place_rate": 0.27876106194690264
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3555555556,
             0.2611111111,
@@ -18980,6 +19232,10 @@
             9
           ],
           "horse_id": "3103596",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 260.0,
+          "average_weight": 257.0,
           "jockey_stats_1y": {
             "starts": 131,
             "wins": 10,
@@ -18998,8 +19254,6 @@
             "quinella_rate": 0.16025641025641027,
             "place_rate": 0.25
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2461538462,
             0.0269230769,
@@ -19130,6 +19384,10 @@
             5
           ],
           "horse_id": "3107414",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 278.0,
+          "average_weight": 271.0,
           "jockey_stats_1y": {
             "starts": 351,
             "wins": 22,
@@ -19148,8 +19406,6 @@
             "quinella_rate": 0.175,
             "place_rate": 0.290625
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.42,
             0.035,
@@ -19280,6 +19536,10 @@
             4
           ],
           "horse_id": "3107589",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 259.0,
+          "average_weight": 254.0,
           "jockey_stats_1y": {
             "starts": 57,
             "wins": 7,
@@ -19298,8 +19558,6 @@
             "quinella_rate": 0.15364583333333334,
             "place_rate": 0.23958333333333334
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3230769231,
             0.0269230769,
@@ -19430,6 +19688,10 @@
             4
           ],
           "horse_id": "3102296",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 279.0,
+          "average_weight": 281.0,
           "jockey_stats_1y": {
             "starts": 415,
             "wins": 17,
@@ -19448,8 +19710,6 @@
             "quinella_rate": 0.2359249329758713,
             "place_rate": 0.3324396782841823
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2133333333,
             0.0233333333,
@@ -19598,6 +19858,10 @@
             9
           ],
           "horse_id": "3105248",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 302.0,
+          "average_weight": 296.0,
           "jockey_stats_1y": {
             "starts": 351,
             "wins": 22,
@@ -19616,8 +19880,6 @@
             "quinella_rate": 0.175,
             "place_rate": 0.290625
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4571428571,
             0.1928571429,
@@ -19748,6 +20010,10 @@
             8
           ],
           "horse_id": "3107536",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 259.0,
+          "average_weight": 266.0,
           "jockey_stats_1y": {
             "starts": 501,
             "wins": 80,
@@ -19766,8 +20032,6 @@
             "quinella_rate": 0.2605210420841683,
             "place_rate": 0.37675350701402804
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3818181818,
             0.0318181818,
@@ -19898,6 +20162,10 @@
             4
           ],
           "horse_id": "3107874",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 258.0,
+          "average_weight": 263.0,
           "jockey_stats_1y": {
             "starts": 316,
             "wins": 18,
@@ -19916,8 +20184,6 @@
             "quinella_rate": 0.136,
             "place_rate": 0.23733333333333334
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3818181818,
             0.1227272727,
@@ -20048,6 +20314,10 @@
             3
           ],
           "horse_id": "3109217",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 282.0,
+          "average_weight": 281.0,
           "jockey_stats_1y": {
             "starts": 468,
             "wins": 52,
@@ -20066,8 +20336,6 @@
             "quinella_rate": 0.2569832402234637,
             "place_rate": 0.39664804469273746
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.16875,
@@ -20198,6 +20466,10 @@
             9
           ],
           "horse_id": "3104675",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 275.0,
+          "average_weight": 271.0,
           "jockey_stats_1y": {
             "starts": 463,
             "wins": 58,
@@ -20216,8 +20488,6 @@
             "quinella_rate": 0.136,
             "place_rate": 0.23733333333333334
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2461538462,
             0.0269230769,
@@ -20348,6 +20618,10 @@
             9
           ],
           "horse_id": "3102672",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 277.0,
+          "average_weight": 280.0,
           "jockey_stats_1y": {
             "starts": 130,
             "wins": 2,
@@ -20366,8 +20640,6 @@
             "quinella_rate": 0.08163265306122448,
             "place_rate": 0.16326530612244897
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.26,
             0.0175,
@@ -20498,6 +20770,10 @@
             2
           ],
           "horse_id": "3104317",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 284.0,
+          "average_weight": 277.0,
           "jockey_stats_1y": {
             "starts": 131,
             "wins": 10,
@@ -20516,8 +20792,6 @@
             "quinella_rate": 0.16025641025641027,
             "place_rate": 0.25
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1882352941,
             0.0205882353,
@@ -20648,6 +20922,10 @@
             5
           ],
           "horse_id": "3109182",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 278.0,
+          "average_weight": 278.0,
           "jockey_stats_1y": {
             "starts": 437,
             "wins": 110,
@@ -20666,8 +20944,6 @@
             "quinella_rate": 0.13333333333333333,
             "place_rate": 0.2282051282051282
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5777777778,
             0.15,
@@ -20798,6 +21074,10 @@
             6
           ],
           "horse_id": "3104279",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 258.0,
+          "average_weight": 260.0,
           "jockey_stats_1y": {
             "starts": 415,
             "wins": 17,
@@ -20816,8 +21096,6 @@
             "quinella_rate": 0.2359249329758713,
             "place_rate": 0.3324396782841823
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2333333333,
             0.0194444444,
@@ -20948,6 +21226,10 @@
             3
           ],
           "horse_id": "3104803",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 261.0,
+          "average_weight": 268.0,
           "jockey_stats_1y": {
             "starts": 57,
             "wins": 7,
@@ -20966,8 +21248,6 @@
             "quinella_rate": 0.16025641025641027,
             "place_rate": 0.25
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2,
             0.0318181818,
@@ -21114,6 +21394,10 @@
             1
           ],
           "horse_id": "3109219",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 277.0,
+          "average_weight": 279.0,
           "jockey_stats_1y": {
             "starts": 421,
             "wins": 41,
@@ -21132,8 +21416,6 @@
             "quinella_rate": 0.24504950495049505,
             "place_rate": 0.3613861386138614
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5333333333,
             0.3916666667,
@@ -21264,6 +21546,10 @@
             9
           ],
           "horse_id": "3103643",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 275.0,
+          "average_weight": 270.0,
           "jockey_stats_1y": {
             "starts": 351,
             "wins": 22,
@@ -21282,8 +21568,6 @@
             "quinella_rate": 0.175,
             "place_rate": 0.290625
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1882352941,
             0.0205882353,
@@ -21414,6 +21698,10 @@
             5
           ],
           "horse_id": "3105238",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 262.0,
+          "average_weight": 257.0,
           "jockey_stats_1y": {
             "starts": 447,
             "wins": 59,
@@ -21432,8 +21720,6 @@
             "quinella_rate": 0.16025641025641027,
             "place_rate": 0.25
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4727272727,
             0.1227272727,
@@ -21564,6 +21850,10 @@
             3
           ],
           "horse_id": "3018797",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 264.0,
+          "average_weight": 267.0,
           "jockey_stats_1y": {
             "starts": 415,
             "wins": 17,
@@ -21582,8 +21872,6 @@
             "quinella_rate": 0.2359249329758713,
             "place_rate": 0.3324396782841823
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.28,
             0.0233333333,
@@ -21714,6 +22002,10 @@
             1
           ],
           "horse_id": "3104287",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 271.0,
+          "average_weight": 275.0,
           "jockey_stats_1y": {
             "starts": 437,
             "wins": 110,
@@ -21732,8 +22024,6 @@
             "quinella_rate": 0.3660531697341513,
             "place_rate": 0.4785276073619632
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3714285714,
             0.1678571429,
@@ -21864,6 +22154,10 @@
             6
           ],
           "horse_id": "3104177",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 288.0,
+          "average_weight": 286.0,
           "jockey_stats_1y": {
             "starts": 326,
             "wins": 12,
@@ -21882,8 +22176,6 @@
             "quinella_rate": 0.2569832402234637,
             "place_rate": 0.39664804469273746
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.325,
             0.084375,
@@ -22014,6 +22306,10 @@
             2
           ],
           "horse_id": "3103725",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 240.0,
+          "average_weight": 244.0,
           "jockey_stats_1y": {
             "starts": 57,
             "wins": 7,
@@ -22032,8 +22328,6 @@
             "quinella_rate": 0.2605210420841683,
             "place_rate": 0.37675350701402804
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4133333333,
             0.0233333333,
@@ -22164,6 +22458,10 @@
             4
           ],
           "horse_id": "3108113",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 272.0,
+          "average_weight": 272.0,
           "jockey_stats_1y": {
             "starts": 479,
             "wins": 80,
@@ -22182,8 +22480,6 @@
             "quinella_rate": 0.3488888888888889,
             "place_rate": 0.4888888888888889
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4333333333,
             0.1958333333,
@@ -22314,6 +22610,10 @@
             7
           ],
           "horse_id": "3105286",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 254.0,
+          "average_weight": 255.0,
           "jockey_stats_1y": {
             "starts": 131,
             "wins": 10,
@@ -22332,8 +22632,6 @@
             "quinella_rate": 0.13333333333333333,
             "place_rate": 0.2282051282051282
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3875,
             0.146875,
@@ -22464,6 +22762,10 @@
             3
           ],
           "horse_id": "3104218",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 291.0,
+          "average_weight": 284.0,
           "jockey_stats_1y": {
             "starts": 468,
             "wins": 52,
@@ -22482,8 +22784,6 @@
             "quinella_rate": 0.20304568527918782,
             "place_rate": 0.3096446700507614
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.26,
             0.0175,
@@ -22632,6 +22932,10 @@
             6
           ],
           "horse_id": "3104799",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 265.0,
+          "average_weight": 255.0,
           "jockey_stats_1y": {
             "starts": 351,
             "wins": 22,
@@ -22650,8 +22954,6 @@
             "quinella_rate": 0.13333333333333333,
             "place_rate": 0.2282051282051282
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1684210526,
             0.0710526316,
@@ -22782,6 +23084,10 @@
             9
           ],
           "horse_id": "3104640",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 284.0,
+          "average_weight": 287.0,
           "jockey_stats_1y": {
             "starts": 479,
             "wins": 80,
@@ -22800,8 +23106,6 @@
             "quinella_rate": 0.3488888888888889,
             "place_rate": 0.4888888888888889
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4,
             0.1038461538,
@@ -22932,6 +23236,10 @@
             8
           ],
           "horse_id": "3102707",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 293.0,
+          "average_weight": 283.0,
           "jockey_stats_1y": {
             "starts": 131,
             "wins": 10,
@@ -22950,8 +23258,6 @@
             "quinella_rate": 0.20304568527918782,
             "place_rate": 0.3096446700507614
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1333333333,
             0.0388888889,
@@ -23082,6 +23388,10 @@
             4
           ],
           "horse_id": "3102094",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 279.0,
+          "average_weight": 283.0,
           "jockey_stats_1y": {
             "starts": 415,
             "wins": 17,
@@ -23100,8 +23410,6 @@
             "quinella_rate": 0.2359249329758713,
             "place_rate": 0.3324396782841823
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1466666667,
             0.0233333333,
@@ -23232,6 +23540,10 @@
             9
           ],
           "horse_id": "3101904",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 249.0,
+          "average_weight": 250.0,
           "jockey_stats_1y": {
             "starts": 437,
             "wins": 110,
@@ -23250,8 +23562,6 @@
             "quinella_rate": 0.3660531697341513,
             "place_rate": 0.4785276073619632
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1571428571,
             0.025,
@@ -23382,6 +23692,10 @@
             10
           ],
           "horse_id": "3107631",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 279.0,
+          "average_weight": 278.0,
           "jockey_stats_1y": {
             "starts": 326,
             "wins": 12,
@@ -23400,8 +23714,6 @@
             "quinella_rate": 0.12331838565022421,
             "place_rate": 0.2242152466367713
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2625,
             0.146875,
@@ -23532,6 +23844,10 @@
             5
           ],
           "horse_id": "3104784",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 258.0,
+          "average_weight": 257.0,
           "jockey_stats_1y": {
             "starts": 195,
             "wins": 8,
@@ -23550,8 +23866,6 @@
             "quinella_rate": 0.20304568527918782,
             "place_rate": 0.3096446700507614
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1777777778,
             0.0194444444,
@@ -23682,6 +23996,10 @@
             4
           ],
           "horse_id": "3103475",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 279.0,
+          "average_weight": 288.0,
           "jockey_stats_1y": {
             "starts": 421,
             "wins": 41,
@@ -23700,8 +24018,6 @@
             "quinella_rate": 0.2359249329758713,
             "place_rate": 0.3324396782841823
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3466666667,
             0.0233333333,
@@ -23832,6 +24148,10 @@
             1
           ],
           "horse_id": "3103803",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 281.0,
+          "average_weight": 283.0,
           "jockey_stats_1y": {
             "starts": 168,
             "wins": 11,
@@ -23850,8 +24170,6 @@
             "quinella_rate": 0.1059190031152648,
             "place_rate": 0.19003115264797507
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1692307692,
             0.1038461538,
@@ -23982,6 +24300,10 @@
             6
           ],
           "horse_id": "3108248",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 286.0,
+          "average_weight": 294.0,
           "jockey_stats_1y": {
             "starts": 468,
             "wins": 52,
@@ -24000,8 +24322,6 @@
             "quinella_rate": 0.3660531697341513,
             "place_rate": 0.4785276073619632
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4769230769,
             0.2576923077,
@@ -24150,6 +24470,10 @@
             2
           ],
           "horse_id": "3104591",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 275.0,
+          "average_weight": 277.0,
           "jockey_stats_1y": {
             "starts": 447,
             "wins": 59,
@@ -24168,8 +24492,6 @@
             "quinella_rate": 0.16287878787878787,
             "place_rate": 0.2765151515151515
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.52,
             0.235,
@@ -24300,6 +24622,10 @@
             8
           ],
           "horse_id": "3101509",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 269.0,
+          "average_weight": 274.0,
           "jockey_stats_1y": {
             "starts": 463,
             "wins": 58,
@@ -24318,8 +24644,6 @@
             "quinella_rate": 0.19469026548672566,
             "place_rate": 0.27876106194690264
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2909090909,
             0.2136363636,
@@ -24450,6 +24774,10 @@
             5
           ],
           "horse_id": "3105283",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 312.0,
+          "average_weight": 302.0,
           "jockey_stats_1y": {
             "starts": 501,
             "wins": 80,
@@ -24468,8 +24796,6 @@
             "quinella_rate": 0.13333333333333333,
             "place_rate": 0.2282051282051282
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.1714285714,
             0.05,
@@ -24600,6 +24926,10 @@
             5
           ],
           "horse_id": "3016953",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 276.0,
+          "average_weight": 301.0,
           "jockey_stats_1y": {
             "starts": 479,
             "wins": 80,
@@ -24618,8 +24948,6 @@
             "quinella_rate": 0.3488888888888889,
             "place_rate": 0.4888888888888889
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.275,
             0.04375,
@@ -24750,6 +25078,10 @@
             4
           ],
           "horse_id": "3104749",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 269.0,
+          "average_weight": 272.0,
           "jockey_stats_1y": {
             "starts": 421,
             "wins": 41,
@@ -24768,8 +25100,6 @@
             "quinella_rate": 0.24504950495049505,
             "place_rate": 0.3613861386138614
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3272727273,
             0.1522727273,
@@ -24900,6 +25230,10 @@
             2
           ],
           "horse_id": "3103962",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 289.0,
+          "average_weight": 289.0,
           "jockey_stats_1y": {
             "starts": 437,
             "wins": 110,
@@ -24918,8 +25252,6 @@
             "quinella_rate": 0.3660531697341513,
             "place_rate": 0.4785276073619632
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.6,
             0.1958333333,
@@ -25050,6 +25382,10 @@
             8
           ],
           "horse_id": "3104237",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 269.0,
+          "average_weight": 279.0,
           "jockey_stats_1y": {
             "starts": 195,
             "wins": 8,
@@ -25068,8 +25404,6 @@
             "quinella_rate": 0.2605210420841683,
             "place_rate": 0.37675350701402804
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3466666667,
             0.1566666667,
@@ -25200,6 +25534,10 @@
             3
           ],
           "horse_id": "3104684",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 257.0,
+          "average_weight": 257.0,
           "jockey_stats_1y": {
             "starts": 326,
             "wins": 12,
@@ -25218,8 +25556,6 @@
             "quinella_rate": 0.12331838565022421,
             "place_rate": 0.2242152466367713
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2888888889,
             0.075,
@@ -25350,6 +25686,10 @@
             3
           ],
           "horse_id": "3107607",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 292.0,
+          "average_weight": 290.0,
           "jockey_stats_1y": {
             "starts": 316,
             "wins": 18,
@@ -25368,8 +25708,6 @@
             "quinella_rate": 0.136,
             "place_rate": 0.23733333333333334
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2666666667,
             0.1125,
@@ -25500,6 +25838,10 @@
             2
           ],
           "horse_id": "3103871",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 267.0,
+          "average_weight": 273.0,
           "jockey_stats_1y": {
             "starts": 57,
             "wins": 7,
@@ -25518,8 +25860,6 @@
             "quinella_rate": 0.24504950495049505,
             "place_rate": 0.3613861386138614
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.2133333333,
             0.09,
@@ -25668,6 +26008,10 @@
             4
           ],
           "horse_id": "3103770",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 258.0,
+          "average_weight": 267.0,
           "jockey_stats_1y": {
             "starts": 45,
             "wins": 4,
@@ -25686,8 +26030,6 @@
             "quinella_rate": 0.2605210420841683,
             "place_rate": 0.37675350701402804
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3444444444,
             0.075,
@@ -25818,6 +26160,10 @@
             4
           ],
           "horse_id": "3104170",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 281.0,
+          "average_weight": 280.0,
           "jockey_stats_1y": {
             "starts": 120,
             "wins": 6,
@@ -25836,8 +26182,6 @@
             "quinella_rate": 0.2707774798927614,
             "place_rate": 0.3512064343163539
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3565217391,
             0.1456521739,
@@ -25968,6 +26312,10 @@
             10
           ],
           "horse_id": "3105264",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 250.0,
+          "average_weight": 249.0,
           "jockey_stats_1y": {
             "starts": 437,
             "wins": 110,
@@ -25986,8 +26334,6 @@
             "quinella_rate": 0.3660531697341513,
             "place_rate": 0.4785276073619632
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5857142857,
             0.3107142857,
@@ -26118,6 +26464,10 @@
             3
           ],
           "horse_id": "3103795",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 277.0,
+          "average_weight": 276.0,
           "jockey_stats_1y": {
             "starts": 131,
             "wins": 10,
@@ -26136,8 +26486,6 @@
             "quinella_rate": 0.16025641025641027,
             "place_rate": 0.25
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3875,
             0.146875,
@@ -26268,6 +26616,10 @@
             5
           ],
           "horse_id": "3103690",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 262.0,
+          "average_weight": 252.0,
           "jockey_stats_1y": {
             "starts": 468,
             "wins": 52,
@@ -26286,8 +26638,6 @@
             "quinella_rate": 0.2569832402234637,
             "place_rate": 0.39664804469273746
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5857142857,
             0.2392857143,
@@ -26418,6 +26768,10 @@
             1
           ],
           "horse_id": "3017660",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 268.0,
+          "average_weight": 273.0,
           "jockey_stats_1y": {
             "starts": 213,
             "wins": 11,
@@ -26436,8 +26790,6 @@
             "quinella_rate": 0.2707774798927614,
             "place_rate": 0.3512064343163539
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5777777778,
             0.2611111111,
@@ -26568,6 +26920,10 @@
             1
           ],
           "horse_id": "3103457",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 277.0,
+          "average_weight": 274.0,
           "jockey_stats_1y": {
             "starts": 479,
             "wins": 80,
@@ -26586,8 +26942,6 @@
             "quinella_rate": 0.3488888888888889,
             "place_rate": 0.4888888888888889
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.6307692308,
             0.3346153846,
@@ -26718,6 +27072,10 @@
             2
           ],
           "horse_id": "3103929",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 244.0,
+          "average_weight": 258.0,
           "jockey_stats_1y": {
             "starts": 501,
             "wins": 80,
@@ -26736,8 +27094,6 @@
             "quinella_rate": 0.24504950495049505,
             "place_rate": 0.3613861386138614
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.3058823529,
             0.0205882353,
@@ -26868,6 +27224,10 @@
             7
           ],
           "horse_id": "3104649",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 255.0,
+          "average_weight": 260.0,
           "jockey_stats_1y": {
             "starts": 463,
             "wins": 58,
@@ -26886,8 +27246,6 @@
             "quinella_rate": 0.2605210420841683,
             "place_rate": 0.37675350701402804
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.4333333333,
             0.1958333333,
@@ -27018,6 +27376,10 @@
             3
           ],
           "horse_id": "3104094",
+          "horse_weight": null,
+          "horse_weight_change": null,
+          "previous_weight": 282.0,
+          "average_weight": 293.0,
           "jockey_stats_1y": {
             "starts": 447,
             "wins": 59,
@@ -27036,8 +27398,6 @@
             "quinella_rate": 0.2359249329758713,
             "place_rate": 0.3324396782841823
           },
-          "horse_weight": null,
-          "horse_weight_change": null,
           "features_v6": [
             0.5125,
             0.209375,
@@ -83544,9 +83904,9 @@
       "20261226",
       "20261227"
     ],
-    "collection_from": "20261222",
-    "collection_through": "20261231",
-    "browse_from": "20251224",
+    "collection_from": "20261223",
+    "collection_through": "20270101",
+    "browse_from": "20251225",
     "history": {
       "status": "ready",
       "through": "20261220",
