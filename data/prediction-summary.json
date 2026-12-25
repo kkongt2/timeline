@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T18:55:52.902Z",
+  "updated_at": "2026-12-25T04:46:10.534Z",
   "window": {
     "min_minutes": 15,
     "max_minutes": 90
   },
-  "recorded_races": 113,
+  "recorded_races": 116,
   "paired": [
     {
       "id": "place:9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5:5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450:b0744dd54030a8e6df586e37db20a71c0f820a275652930930f362a4e526fcfd",
@@ -33,10 +33,10 @@
       "kind": "place",
       "model": "5.0-history",
       "bundle_hash": "9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5",
-      "recorded": 113,
+      "recorded": 116,
       "settled": 113,
       "hits": 57,
-      "pending": 0,
+      "pending": 3,
       "void": 0,
       "brier_sum": 28.585664683554747,
       "hit_rate": 0.504424778761062,
@@ -48,10 +48,10 @@
       "kind": "pair",
       "model": "5.0-history",
       "bundle_hash": "9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5",
-      "recorded": 113,
+      "recorded": 116,
       "settled": 112,
       "hits": 22,
-      "pending": 0,
+      "pending": 3,
       "void": 1,
       "brier_sum": 17.364034629338203,
       "hit_rate": 0.19642857142857142,
@@ -63,10 +63,10 @@
       "kind": "place",
       "model": "7.0-race-pace",
       "bundle_hash": "5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450",
-      "recorded": 110,
+      "recorded": 113,
       "settled": 109,
       "hits": 62,
-      "pending": 0,
+      "pending": 3,
       "void": 1,
       "brier_sum": 26.384576928423826,
       "hit_rate": 0.5688073394495413,
@@ -78,10 +78,10 @@
       "kind": "pair",
       "model": "7.0-race-pace",
       "bundle_hash": "5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450",
-      "recorded": 110,
+      "recorded": 113,
       "settled": 109,
       "hits": 26,
-      "pending": 0,
+      "pending": 3,
       "void": 1,
       "brier_sum": 18.7652247255096,
       "hit_rate": 0.23853211009174313,
@@ -93,10 +93,10 @@
       "kind": "place",
       "model": "6.0-conditions",
       "bundle_hash": "6da398f5f9bcfd8f0464ae58970d3048e8686e54c3060af33030d4a9beac13d9",
-      "recorded": 56,
+      "recorded": 57,
       "settled": 56,
       "hits": 33,
-      "pending": 0,
+      "pending": 1,
       "void": 0,
       "brier_sum": 13.59055969379393,
       "hit_rate": 0.5892857142857143,
@@ -104,6 +104,144 @@
     }
   ],
   "recent": [
+    {
+      "id": "20261225:busan:5",
+      "date": "20261225",
+      "venue": "busan",
+      "race_no": 5,
+      "saved_at": "2026-12-25T04:46:10.534Z",
+      "tracks": {
+        "general": {
+          "place": {
+            "numbers": [
+              10
+            ],
+            "prob": 0.674297865031898,
+            "status": "pending"
+          },
+          "pair": {
+            "numbers": [
+              5,
+              10
+            ],
+            "prob": 0.27278598267801935,
+            "status": "pending"
+          }
+        },
+        "challenger": {
+          "place": {
+            "numbers": [
+              10
+            ],
+            "prob": 0.6293501967014744,
+            "status": "pending"
+          },
+          "pair": {
+            "numbers": [
+              5,
+              10
+            ],
+            "prob": 0.23929578778229232,
+            "status": "pending"
+          }
+        },
+        "selective": {
+          "place": {
+            "numbers": [
+              10
+            ],
+            "prob": 0.5966284339883908,
+            "status": "pending"
+          }
+        }
+      }
+    },
+    {
+      "id": "20261225:jeju:4",
+      "date": "20261225",
+      "venue": "jeju",
+      "race_no": 4,
+      "saved_at": "2026-12-25T04:46:10.534Z",
+      "tracks": {
+        "general": {
+          "place": {
+            "numbers": [
+              1
+            ],
+            "prob": 0.5435115091857735,
+            "status": "pending"
+          },
+          "pair": {
+            "numbers": [
+              1,
+              5
+            ],
+            "prob": 0.2382234574014273,
+            "status": "pending"
+          }
+        },
+        "challenger": {
+          "place": {
+            "numbers": [
+              1
+            ],
+            "prob": 0.581036621647253,
+            "status": "pending"
+          },
+          "pair": {
+            "numbers": [
+              1,
+              5
+            ],
+            "prob": 0.22131173835392975,
+            "status": "pending"
+          }
+        }
+      }
+    },
+    {
+      "id": "20261225:jeju:5",
+      "date": "20261225",
+      "venue": "jeju",
+      "race_no": 5,
+      "saved_at": "2026-12-25T04:46:10.534Z",
+      "tracks": {
+        "general": {
+          "place": {
+            "numbers": [
+              10
+            ],
+            "prob": 0.5595547139680663,
+            "status": "pending"
+          },
+          "pair": {
+            "numbers": [
+              5,
+              10
+            ],
+            "prob": 0.19695358682573064,
+            "status": "pending"
+          }
+        },
+        "challenger": {
+          "place": {
+            "numbers": [
+              10
+            ],
+            "prob": 0.5709976207765284,
+            "status": "pending"
+          },
+          "pair": {
+            "numbers": [
+              5,
+              10
+            ],
+            "prob": 0.17890437934066486,
+            "status": "pending"
+          }
+        }
+      }
+    },
     {
       "id": "20261220:busan:3",
       "date": "20261220",
@@ -5506,181 +5644,6 @@
             "status": "settled",
             "hit": true,
             "odds": 1
-          }
-        }
-      }
-    },
-    {
-      "id": "20260918:busan:6",
-      "date": "20260918",
-      "venue": "busan",
-      "race_no": 6,
-      "saved_at": "2026-09-18T06:44:05.089Z",
-      "tracks": {
-        "general": {
-          "place": {
-            "numbers": [
-              1
-            ],
-            "prob": 0.7596149125071064,
-            "status": "settled",
-            "hit": true,
-            "odds": 1
-          },
-          "pair": {
-            "numbers": [
-              1,
-              2
-            ],
-            "prob": 0.36828478765454076,
-            "status": "settled",
-            "hit": true,
-            "odds": 1.3
-          }
-        },
-        "challenger": {
-          "place": {
-            "numbers": [
-              1
-            ],
-            "prob": 0.6524958489354454,
-            "status": "settled",
-            "hit": true,
-            "odds": 1
-          },
-          "pair": {
-            "numbers": [
-              1,
-              2
-            ],
-            "prob": 0.3333330114908151,
-            "status": "settled",
-            "hit": true,
-            "odds": 1.3
-          }
-        },
-        "selective": {
-          "place": {
-            "numbers": [
-              2
-            ],
-            "prob": 0.6742249529281684,
-            "status": "settled",
-            "hit": true,
-            "odds": 1.1
-          }
-        }
-      }
-    },
-    {
-      "id": "20260918:busan:7",
-      "date": "20260918",
-      "venue": "busan",
-      "race_no": 7,
-      "saved_at": "2026-09-18T06:44:05.089Z",
-      "tracks": {
-        "general": {
-          "place": {
-            "numbers": [
-              4
-            ],
-            "prob": 0.6028831904720958,
-            "status": "settled",
-            "hit": false,
-            "odds": 0
-          },
-          "pair": {
-            "numbers": [
-              1,
-              4
-            ],
-            "prob": 0.2211480402783832,
-            "status": "settled",
-            "hit": false,
-            "odds": 0
-          }
-        },
-        "challenger": {
-          "place": {
-            "numbers": [
-              4
-            ],
-            "prob": 0.6875510972116974,
-            "status": "settled",
-            "hit": false,
-            "odds": 0
-          },
-          "pair": {
-            "numbers": [
-              1,
-              4
-            ],
-            "prob": 0.3968552962939302,
-            "status": "settled",
-            "hit": false,
-            "odds": 0
-          }
-        },
-        "selective": {
-          "place": {
-            "numbers": [
-              4
-            ],
-            "prob": 0.6171622145739297,
-            "status": "settled",
-            "hit": false,
-            "odds": 0
-          }
-        }
-      }
-    },
-    {
-      "id": "20260918:jeju:7",
-      "date": "20260918",
-      "venue": "jeju",
-      "race_no": 7,
-      "saved_at": "2026-09-18T06:44:05.089Z",
-      "tracks": {
-        "general": {
-          "place": {
-            "numbers": [
-              6
-            ],
-            "prob": 0.5185243139229763,
-            "status": "settled",
-            "hit": false,
-            "odds": 0
-          },
-          "pair": {
-            "numbers": [
-              2,
-              6
-            ],
-            "prob": 0.45846303888853474,
-            "status": "settled",
-            "hit": false,
-            "odds": 0
-          }
-        },
-        "challenger": {
-          "place": {
-            "numbers": [
-              5
-            ],
-            "prob": 0.6692762057458963,
-            "status": "settled",
-            "hit": true,
-            "odds": 1.5
-          },
-          "pair": {
-            "numbers": [
-              5,
-              6
-            ],
-            "prob": 0.31140194520324,
-            "status": "settled",
-            "hit": false,
-            "odds": 0
           }
         }
       }
