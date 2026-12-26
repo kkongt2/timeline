@@ -238,7 +238,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261225&realRcNo=3",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:jeju:1": {
     "status": "confirmed",
@@ -317,7 +317,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261225&realRcNo=1",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:jeju:2": {
     "status": "confirmed",
@@ -397,7 +397,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261225&realRcNo=2",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:jeju:3": {
     "status": "confirmed",
@@ -477,7 +477,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261225&realRcNo=3",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:busan:5": {
     "status": "confirmed",
@@ -558,7 +558,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261225&realRcNo=5",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:jeju:4": {
     "status": "confirmed",
@@ -638,7 +638,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261225&realRcNo=4",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:jeju:5": {
     "status": "confirmed",
@@ -718,7 +718,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261225&realRcNo=5",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:busan:4": {
     "status": "confirmed",
@@ -799,7 +799,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261225&realRcNo=4",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:busan:6": {
     "status": "confirmed",
@@ -879,7 +879,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261225&realRcNo=6",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:busan:7": {
     "status": "confirmed",
@@ -960,7 +960,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261225&realRcNo=7",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:busan:8": {
     "status": "confirmed",
@@ -1041,7 +1041,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261225&realRcNo=8",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:busan:9": {
     "status": "confirmed",
@@ -1121,7 +1121,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261225&realRcNo=9",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:busan:10": {
     "status": "confirmed",
@@ -1202,7 +1202,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=3&realRcDate=20261225&realRcNo=10",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:jeju:6": {
     "status": "confirmed",
@@ -1282,7 +1282,7 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261225&realRcNo=6",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   },
   "20261225:jeju:7": {
     "status": "confirmed",
@@ -1362,6 +1362,6 @@
     },
     "version": 3,
     "source": "https://race.kra.co.kr/raceScore/ScoretableDetailList.do?Act=04&Sub=1&meet=2&realRcDate=20261225&realRcNo=7",
-    "checked_at": "2026-12-26T13:42:03+09:00"
+    "checked_at": "2026-12-26T20:18:40+09:00"
   }
 }
