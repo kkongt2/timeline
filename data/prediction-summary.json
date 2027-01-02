@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T04:58:17.741Z",
+  "updated_at": "2027-01-02T12:00:16.492Z",
   "window": {
     "min_minutes": 15,
     "max_minutes": 90
@@ -12,16 +12,16 @@
       "kind": "place",
       "baseline_model": "5.0-history",
       "challenger_model": "7.0-race-pace",
-      "races": 121,
-      "baseline_hits": 62,
-      "challenger_hits": 68
+      "races": 124,
+      "baseline_hits": 63,
+      "challenger_hits": 71
     },
     {
       "id": "pair:9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5:5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450:b0744dd54030a8e6df586e37db20a71c0f820a275652930930f362a4e526fcfd",
       "kind": "pair",
       "baseline_model": "5.0-history",
       "challenger_model": "7.0-race-pace",
-      "races": 121,
+      "races": 124,
       "baseline_hits": 25,
       "challenger_hits": 29
     }
@@ -34,13 +34,13 @@
       "model": "5.0-history",
       "bundle_hash": "9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5",
       "recorded": 128,
-      "settled": 125,
-      "hits": 63,
-      "pending": 3,
+      "settled": 128,
+      "hits": 64,
+      "pending": 0,
       "void": 0,
-      "brier_sum": 31.708778477136143,
-      "hit_rate": 0.504,
-      "brier": 0.25367022781708914
+      "brier_sum": 32.450916740898606,
+      "hit_rate": 0.5,
+      "brier": 0.25352278703827036
     },
     {
       "id": "general:9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5:b0744dd54030a8e6df586e37db20a71c0f820a275652930930f362a4e526fcfd:pair",
@@ -49,13 +49,13 @@
       "model": "5.0-history",
       "bundle_hash": "9b88edb3a329b39d8ebbb8da883b7464725e379310823928d10899cd6ef197c5",
       "recorded": 128,
-      "settled": 124,
+      "settled": 127,
       "hits": 25,
-      "pending": 3,
+      "pending": 0,
       "void": 1,
-      "brier_sum": 19.595535618827185,
-      "hit_rate": 0.20161290322580644,
-      "brier": 0.15802851305505794
+      "brier_sum": 19.756058442679084,
+      "hit_rate": 0.1968503937007874,
+      "brier": 0.1555595152966857
     },
     {
       "id": "challenger:5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450:b0744dd54030a8e6df586e37db20a71c0f820a275652930930f362a4e526fcfd:place",
@@ -64,13 +64,13 @@
       "model": "7.0-race-pace",
       "bundle_hash": "5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450",
       "recorded": 125,
-      "settled": 121,
-      "hits": 68,
-      "pending": 3,
+      "settled": 124,
+      "hits": 71,
+      "pending": 0,
       "void": 1,
-      "brier_sum": 29.01021482772393,
-      "hit_rate": 0.5619834710743802,
-      "brier": 0.23975384155143745
+      "brier_sum": 29.587096091647712,
+      "hit_rate": 0.5725806451612904,
+      "brier": 0.23860561364232027
     },
     {
       "id": "challenger:5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450:b0744dd54030a8e6df586e37db20a71c0f820a275652930930f362a4e526fcfd:pair",
@@ -79,13 +79,13 @@
       "model": "7.0-race-pace",
       "bundle_hash": "5fc4c2d8a9806cf7b639990692a80a757ca16f7b8f71d5cd3c53e1da2ecaf450",
       "recorded": 125,
-      "settled": 121,
+      "settled": 124,
       "hits": 29,
-      "pending": 3,
+      "pending": 0,
       "void": 1,
-      "brier_sum": 21.149476053495142,
-      "hit_rate": 0.2396694214876033,
-      "brier": 0.1747890582933483
+      "brier_sum": 21.24902298778377,
+      "hit_rate": 0.23387096774193547,
+      "brier": 0.17136308861115945
     },
     {
       "id": "selective:6da398f5f9bcfd8f0464ae58970d3048e8686e54c3060af33030d4a9beac13d9:b0744dd54030a8e6df586e37db20a71c0f820a275652930930f362a4e526fcfd:place",
@@ -94,13 +94,13 @@
       "model": "6.0-conditions",
       "bundle_hash": "6da398f5f9bcfd8f0464ae58970d3048e8686e54c3060af33030d4a9beac13d9",
       "recorded": 63,
-      "settled": 61,
-      "hits": 35,
-      "pending": 2,
+      "settled": 63,
+      "hits": 37,
+      "pending": 0,
       "void": 0,
-      "brier_sum": 15.034446850957659,
-      "hit_rate": 0.5737704918032787,
-      "brier": 0.24646634181897803
+      "brier_sum": 15.386344931374381,
+      "hit_rate": 0.5873015873015873,
+      "brier": 0.24422769732340288
     }
   ],
   "recent": [
@@ -117,7 +117,9 @@
               6
             ],
             "prob": 0.5402945307332017,
-            "status": "pending"
+            "status": "settled",
+            "hit": false,
+            "odds": 0
           },
           "pair": {
             "numbers": [
@@ -125,7 +127,9 @@
               7
             ],
             "prob": 0.19421182427314898,
-            "status": "pending"
+            "status": "settled",
+            "hit": false,
+            "odds": 0
           }
         },
         "challenger": {
@@ -134,7 +138,9 @@
               7
             ],
             "prob": 0.6301694643230868,
-            "status": "pending"
+            "status": "settled",
+            "hit": true,
+            "odds": 1.8
           },
           "pair": {
             "numbers": [
@@ -142,7 +148,9 @@
               7
             ],
             "prob": 0.1706067371929046,
-            "status": "pending"
+            "status": "settled",
+            "hit": false,
+            "odds": 0
           }
         }
       }
@@ -160,7 +168,9 @@
               11
             ],
             "prob": 0.5465491298671493,
-            "status": "pending"
+            "status": "settled",
+            "hit": false,
+            "odds": 0
           },
           "pair": {
             "numbers": [
@@ -168,7 +178,9 @@
               11
             ],
             "prob": 0.25486974964624376,
-            "status": "pending"
+            "status": "settled",
+            "hit": false,
+            "odds": 0
           }
         },
         "challenger": {
@@ -177,7 +189,9 @@
               3
             ],
             "prob": 0.5138310194848853,
-            "status": "pending"
+            "status": "settled",
+            "hit": true,
+            "odds": 1.6
           },
           "pair": {
             "numbers": [
@@ -185,7 +199,9 @@
               3
             ],
             "prob": 0.1948265732535539,
-            "status": "pending"
+            "status": "settled",
+            "hit": false,
+            "odds": 0
           }
         },
         "selective": {
@@ -194,7 +210,9 @@
               3
             ],
             "prob": 0.5742048467840506,
-            "status": "pending"
+            "status": "settled",
+            "hit": true,
+            "odds": 1.6
           }
         }
       }
@@ -212,7 +230,9 @@
               6
             ],
             "prob": 0.6107646824044449,
-            "status": "pending"
+            "status": "settled",
+            "hit": true,
+            "odds": 1.3
           },
           "pair": {
             "numbers": [
@@ -220,7 +240,9 @@
               9
             ],
             "prob": 0.24051195787248547,
-            "status": "pending"
+            "status": "settled",
+            "hit": false,
+            "odds": 0
           }
         },
         "challenger": {
@@ -229,7 +251,9 @@
               6
             ],
             "prob": 0.5486172785876692,
-            "status": "pending"
+            "status": "settled",
+            "hit": true,
+            "odds": 1.3
           },
           "pair": {
             "numbers": [
@@ -237,7 +261,9 @@
               6
             ],
             "prob": 0.18023008036200852,
-            "status": "pending"
+            "status": "settled",
+            "hit": false,
+            "odds": 0
           }
         },
         "selective": {
@@ -246,7 +272,9 @@
               6
             ],
             "prob": 0.5869666261492549,
-            "status": "pending"
+            "status": "settled",
+            "hit": true,
+            "odds": 1.3
           }
         }
       }
